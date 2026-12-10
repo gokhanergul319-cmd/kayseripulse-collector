@@ -2,8 +2,8 @@ name: Etkinlik topla
 
 on:
   schedule:
-    # UTC. Türkiye saatiyle 08:17 ve 18:17 (sinemalar günün seanslarını sabah yayınlıyor).
-    - cron: "17 5,15 * * *"
+    # UTC. Her cuma Türkiye saatiyle 08:00.
+    - cron: "0 5 * * 5"
   workflow_dispatch:
 
 permissions:
