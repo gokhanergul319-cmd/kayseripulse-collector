@@ -1,7 +1,7 @@
 {
  "source": "kayseripulse-collector",
  "version": 2,
- "generated_at": "2026-12-10T14:59:49+03:00",
+ "generated_at": "2026-12-10T15:41:13+03:00",
  "sources": [
   {
    "key": "ekm",
@@ -11,7 +11,7 @@
    "found": 53,
    "upcoming": 18,
    "error": null,
-   "last_success": "2026-12-10T14:59:49+03:00"
+   "last_success": "2026-12-10T15:41:13+03:00"
   },
   {
    "key": "jjpub-kayseri",
@@ -21,7 +21,7 @@
    "found": 8,
    "upcoming": 8,
    "error": null,
-   "last_success": "2026-12-10T14:59:49+03:00"
+   "last_success": "2026-12-10T15:41:13+03:00"
   },
   {
    "key": "devlet-tiyatrosu",
@@ -31,7 +31,7 @@
    "found": 13,
    "upcoming": 13,
    "error": null,
-   "last_success": "2026-12-10T14:59:49+03:00"
+   "last_success": "2026-12-10T15:41:13+03:00"
   },
   {
    "key": "erciyes-universitesi",
@@ -41,7 +41,7 @@
    "found": 15,
    "upcoming": 4,
    "error": null,
-   "last_success": "2026-12-10T14:59:49+03:00"
+   "last_success": "2026-12-10T15:41:13+03:00"
   },
   {
    "key": "eru-yapay-zeka",
@@ -51,7 +51,7 @@
    "found": 18,
    "upcoming": 0,
    "error": null,
-   "last_success": "2026-12-10T14:59:49+03:00"
+   "last_success": "2026-12-10T15:41:13+03:00"
   },
   {
    "key": "kayseri-buyuksehir",
@@ -61,7 +61,7 @@
    "found": 11,
    "upcoming": 0,
    "error": null,
-   "last_success": "2026-12-10T14:59:49+03:00"
+   "last_success": "2026-12-10T15:41:13+03:00"
   },
   {
    "key": "melikgazi-belediyesi",
@@ -71,7 +71,7 @@
    "found": 12,
    "upcoming": 0,
    "error": null,
-   "last_success": "2026-12-10T14:59:49+03:00"
+   "last_success": "2026-12-10T15:41:13+03:00"
   },
   {
    "key": "sinema-siberofis",
@@ -81,7 +81,7 @@
    "found": 10,
    "upcoming": 279,
    "error": null,
-   "last_success": "2026-12-10T14:59:49+03:00"
+   "last_success": "2026-12-10T15:41:13+03:00"
   },
   {
    "key": "sinema-cinefora",
@@ -91,16 +91,16 @@
    "found": 5,
    "upcoming": 23,
    "error": null,
-   "last_success": "2026-12-10T14:59:49+03:00"
+   "last_success": "2026-12-10T15:41:13+03:00"
   },
   {
    "key": "kutuphaneler",
    "name": "Kütüphaneler (açık veri + resmi sayfalar)",
    "url": "https://acikveri.kayseri.bel.tr/veri-seti/kayseri-kutuphaneler/31",
-   "ok": true,
+   "ok": false,
    "found": 27,
    "upcoming": 15,
-   "error": null,
+   "error": "açık veri: robots.txt okunamadı: <urlopen error timed out>",
    "last_success": "2026-12-10T14:59:49+03:00"
   }
  ],
