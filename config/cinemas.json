@@ -1,0 +1,76 @@
+{
+  "_note": "Elle doğrulanan salonlar. showtimes öğesi: movie_title, date (YYYY-MM-DD), time (SS:DD), source_url (zorunlu); hall, format, price, ticket_url (isteğe bağlı). Doğrulanmamış seans eklemeyin.",
+  "cinemas": [
+    {
+      "external_id": "cinema-paribu-forum-kayseri",
+      "name": "Paribu Cineverse — Forum Kayseri",
+      "place": "Hunat Mah., Sivas Cad., No:24/1, Kat:2, Forum Kayseri AVM, Melikgazi / Kayseri",
+      "checked_at": "2026-12-10",
+      "showtimes": [],
+      "ticket_url": "https://www.paribucineverse.com",
+      "feed": {
+        "provider": "siberofis",
+        "theater": "Forum Kayseri"
+      },
+      "latitude": 38.7392,
+      "longitude": 35.4865,
+      "coord_precision": "exact"
+    },
+    {
+      "external_id": "cinema-paribu-kayseri-park",
+      "name": "Paribu Cineverse — Kayseri Park",
+      "place": "Alparslan Mah., Orgeneral Eşref Bitlis Blv., No:10/145, Kayseri Park AVM, Melikgazi / Kayseri",
+      "checked_at": "2026-12-10",
+      "showtimes": [],
+      "ticket_url": "https://www.paribucineverse.com",
+      "feed": {
+        "provider": "siberofis",
+        "theater": "Kayseri Park"
+      },
+      "latitude": 38.7276,
+      "longitude": 35.5188,
+      "coord_precision": "exact"
+    },
+    {
+      "external_id": "cinema-onay-cinelux-ipeksaray",
+      "name": "Onay Cinelux — İpeksaray AVM",
+      "place": "Melikgazi Mah., Sivas Cad., İpeksaray AVM, Melikgazi / Kayseri",
+      "checked_at": "2026-12-10",
+      "showtimes": [],
+      "ticket_url": "https://biletinial.com",
+      "latitude": 38.7324,
+      "longitude": 35.5268,
+      "coord_precision": "approximate"
+    },
+    {
+      "external_id": "cinema-cinefora-ildem-park",
+      "name": "Cinefora — İldem Park AVM (Kaysermall)",
+      "place": "Gesi Fatih Mah., Günsazak Cad., İldem Park AVM, Melikgazi / Kayseri",
+      "checked_at": "2026-12-10",
+      "showtimes": [],
+      "feed": {
+        "provider": "cinefora",
+        "branch": "kayseri-ildem-park-cinefora",
+        "price_page": "ldem-park"
+      },
+      "latitude": 38.786909,
+      "longitude": 35.605598,
+      "coord_precision": "approximate",
+      "ticket_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+      "external_id": "cinema-kasseria-avm",
+      "name": "Kayseri Kasseria AVM Sineması",
+      "place": "Kasseria AVM, Melikgazi / Kayseri",
+      "checked_at": "2026-12-10",
+      "showtimes": []
+    },
+    {
+      "external_id": "cinema-develi-mustafa-aksu",
+      "name": "Develi Mustafa Aksu Kültür Merkezi Sineması",
+      "place": "Develi / Kayseri",
+      "checked_at": "2026-12-10",
+      "showtimes": []
+    }
+  ]
+}

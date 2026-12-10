@@ -1,0 +1,233 @@
+{
+ "_note": "Resmi kaynaklarla eşleştirilmiş kütüphaneler. Açık veri setindeki adsız iki kayıt ve 2016'da kapatılan Melikşah Üniversitesi kütüphanesi alınmadı. kayseri.kutuphane.gov.tr robots.txt ile otomatik erişimi yasakladığı için oradan veri alınmaz.",
+ "libraries": [
+  {
+   "id": "merkez-halk",
+   "name": "Merkez Halk Kütüphanesi",
+   "name_en": "Central Public Library",
+   "type": "kbb",
+   "page": "merkez-halk-kutuphanesi",
+   "dataset": "MERKEZ KÜTÜPHANESİ"
+  },
+  {
+   "id": "sehir",
+   "name": "Şehir Kütüphanesi",
+   "name_en": "City Library",
+   "type": "kbb",
+   "page": "sehir-kutuphanesi",
+   "latitude": 38.717431,
+   "longitude": 35.488822,
+   "coord_precision": "approximate"
+  },
+  {
+   "id": "gevher-nesibe",
+   "name": "Gevher Nesibe Kütüphanesi",
+   "name_en": "Gevher Nesibe Library",
+   "type": "kbb",
+   "page": "gevher-nesibe-kutuphanesi",
+   "dataset": "GEVHER NESİBE KÜTÜPHANESİ"
+  },
+  {
+   "id": "sezai-karakoc",
+   "name": "Sezai Karakoç Kütüphanesi",
+   "name_en": "Sezai Karakoç Library",
+   "type": "kbb",
+   "page": "sezai-karakoc-kutuphanesi",
+   "dataset": "BELSİN KÜTÜPHANESİ"
+  },
+  {
+   "id": "erkilet",
+   "name": "Erkilet Kütüphanesi",
+   "name_en": "Erkilet Library",
+   "type": "kbb",
+   "page": "erkilet-kutuphanesi",
+   "latitude": 38.787956,
+   "longitude": 35.454388,
+   "coord_precision": "exact"
+  },
+  {
+   "id": "argincik",
+   "name": "Argıncık Semt Kütüphanesi",
+   "name_en": "Argıncık District Library",
+   "type": "kbb",
+   "page": "argincik-semt-kutuphanesi",
+   "latitude": 38.747697,
+   "longitude": 35.515536,
+   "coord_precision": "exact"
+  },
+  {
+   "id": "beyazsehir",
+   "name": "Beyazşehir Halk Kütüphanesi",
+   "name_en": "Beyazşehir Public Library",
+   "type": "kbb",
+   "page": "beyazsehir-halk-kutuphanesi",
+   "latitude": 38.78458,
+   "longitude": 35.587728,
+   "coord_precision": "exact"
+  },
+  {
+   "id": "ziya-gokalp",
+   "name": "Ziya Gökalp Semt Kütüphanesi",
+   "name_en": "Ziya Gökalp District Library",
+   "type": "kbb",
+   "page": "ziya-gokalp-semt-kutuphanesi",
+   "latitude": 38.743589,
+   "longitude": 35.442061,
+   "coord_precision": "exact"
+  },
+  {
+   "id": "altinoluk",
+   "name": "Altınoluk Sosyal Yaşam Merkezi Kütüphanesi",
+   "name_en": "Altınoluk Community Centre Library",
+   "type": "kbb",
+   "page": "altinoluk-sosyal-yasam-merkezi",
+   "latitude": 38.69733,
+   "longitude": 35.437748,
+   "coord_precision": "approximate"
+  },
+  {
+   "id": "fuat-attaroglu",
+   "name": "Fuat Attaroğlu Çocuk Kütüphanesi ve Müzik Okulu",
+   "name_en": "Fuat Attaroğlu Children's Library and Music School",
+   "type": "kbb",
+   "page": "fuat-attaroglu-cocuk-kutuphanesi",
+   "latitude": 38.738681,
+   "longitude": 35.512207,
+   "coord_precision": "approximate"
+  },
+  {
+   "id": "halit-ozkaya",
+   "name": "Halit Özkaya Kütüphanesi",
+   "name_en": "Halit Özkaya Library",
+   "type": "kbb",
+   "page": "halit-ozkaya-kutuphanesi",
+   "latitude": 38.647465,
+   "longitude": 35.451239,
+   "coord_precision": "approximate"
+  },
+  {
+   "id": "ildem-yesilyurt",
+   "name": "İldem Yeşilyurt Kütüphanesi",
+   "name_en": "İldem Yeşilyurt Library",
+   "type": "kbb",
+   "page": "ildem-yesilyurt-kutuphanesi",
+   "latitude": 38.80518,
+   "longitude": 35.614462,
+   "coord_precision": "approximate"
+  },
+  {
+   "id": "mevlana",
+   "name": "Mevlana Kütüphanesi",
+   "name_en": "Mevlana Library",
+   "type": "kbb",
+   "page": "mevlana-kutuphanesi",
+   "latitude": 38.704633,
+   "longitude": 35.553557,
+   "coord_precision": "approximate"
+  },
+  {
+   "id": "talas-mevlana-sym",
+   "name": "Talas Mevlana Sosyal Yaşam Merkezi Kütüphanesi",
+   "name_en": "Talas Mevlana Community Centre Library",
+   "type": "kbb",
+   "page": "talas-mevlana-sosyal-yasam-merkezi-kutuphanesi",
+   "latitude": 38.71916,
+   "longitude": 35.557878,
+   "coord_precision": "approximate"
+  },
+  {
+   "id": "yakut",
+   "name": "Yakut Semt Kütüphanesi",
+   "name_en": "Yakut District Library",
+   "type": "kbb",
+   "page": "yakut-semt-kutuphanesi",
+   "latitude": 38.738165,
+   "longitude": 35.493043,
+   "coord_precision": "approximate"
+  },
+  {
+   "id": "hisarcik",
+   "name": "Hisarcık Halk Kütüphanesi",
+   "name_en": "Hisarcık Public Library",
+   "type": "dataset",
+   "dataset": "HİSARCIK İL HALK KÜTÜPHANESİ"
+  },
+  {
+   "id": "selcuklu",
+   "name": "Mimarsinan Selçuklu Halk Kütüphanesi",
+   "name_en": "Mimarsinan Selçuklu Public Library",
+   "type": "dataset",
+   "dataset": "MİMARSİNAN SELÇUKLU HALK KÜTÜPHANESİ"
+  },
+  {
+   "id": "feyzioglu",
+   "name": "A. Necmettin Feyzioğlu Halk Kütüphanesi",
+   "name_en": "A. Necmettin Feyzioğlu Public Library",
+   "type": "dataset",
+   "dataset": "N. FEYZİOĞLU HALK KÜTÜPHANESİ"
+  },
+  {
+   "id": "hikmet-tas",
+   "name": "Merkez Hikmet Taş Çocuk Kütüphanesi",
+   "name_en": "Hikmet Taş Children's Library",
+   "type": "dataset",
+   "dataset": "MERKEZ HİKMET TAŞ ÇOCUK KÜTÜPHANESİ"
+  },
+  {
+   "id": "erkiletli-mehmet-pasa",
+   "name": "Erkiletli Mehmet Paşa Halk Kütüphanesi",
+   "name_en": "Erkiletli Mehmet Pasha Public Library",
+   "type": "dataset",
+   "dataset": "ERKİLETLİ MEHMET PAŞA HALK KÜTÜPHANESİ"
+  },
+  {
+   "id": "incesu",
+   "name": "İncesu İlçe Halk Kütüphanesi",
+   "name_en": "İncesu Public Library",
+   "type": "dataset",
+   "dataset": "İNCESU İLÇE HALK KÜTÜPHANESİ"
+  },
+  {
+   "id": "rasit-efendi",
+   "name": "Raşit Efendi Eski Eserler Kütüphanesi",
+   "name_en": "Raşit Efendi Rare Books Library",
+   "type": "dataset",
+   "dataset": "RAŞİT EFENDİ ESKİ ESERLER KÜTÜPHANESİ"
+  },
+  {
+   "id": "talas-timucin",
+   "name": "Talas Fatma-Kemal Timuçin İlçe Halk Kütüphanesi",
+   "name_en": "Talas Fatma-Kemal Timuçin Public Library",
+   "type": "dataset",
+   "dataset": "TALAS FATMA-KEMAL TİMUÇİN İLÇE HALK KÜTÜPHANESİ"
+  },
+  {
+   "id": "75-yil",
+   "name": "75. Yıl İl Halk Kütüphanesi",
+   "name_en": "75th Anniversary Provincial Library",
+   "type": "dataset",
+   "dataset": "75. YIL İL HALK KÜTÜPHANESİ"
+  },
+  {
+   "id": "yesil-mahalle",
+   "name": "Yeşil Mahalle Kütüphanesi",
+   "name_en": "Yeşil Mahalle Library",
+   "type": "dataset",
+   "dataset": "YEŞİL MAHALLE KÜTÜPHANESİ"
+  },
+  {
+   "id": "yesilhisar",
+   "name": "Yeşilhisar Halk Kütüphanesi",
+   "name_en": "Yeşilhisar Public Library",
+   "type": "dataset",
+   "dataset": "YEŞİLHİSAR HALK KÜTÜPHANESİ"
+  },
+  {
+   "id": "nny",
+   "name": "Nuh Naci Yazgan Üniversitesi Kütüphanesi",
+   "name_en": "Nuh Naci Yazgan University Library",
+   "type": "dataset",
+   "dataset": "NUH NACİ YAZGAN ÜNİVERSİTESİ KÜTÜPHANESİ"
+  }
+ ]
+}

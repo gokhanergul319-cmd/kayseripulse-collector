@@ -1,0 +1,39 @@
+name: Etkinlik topla
+
+on:
+  schedule:
+    # UTC. Türkiye saatiyle 08:17 ve 18:17 (sinemalar günün seanslarını sabah yayınlıyor).
+    - cron: "17 5,15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Testler
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Etkinlikleri topla
+        run: python3 -m collector.collect
+
+      - name: Beslemeyi kaydet
+        run: |
+          if git diff --quiet -- data/events_feed.json; then
+            echo "Değişiklik yok."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/events_feed.json
+          git commit -m "Etkinlik beslemesi güncellendi"
+          git push

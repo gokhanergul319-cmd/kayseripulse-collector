@@ -1,0 +1,34 @@
+{
+  "sources": [
+    {"key": "ekm", "name": "Erciyes Kültür Merkezi", "url": "https://erciyeskulturmerkezi.com/", "enabled": true},
+    {"key": "jjpub-kayseri", "name": "JJ Pub Kayseri", "url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlikler", "enabled": true},
+    {"key": "devlet-tiyatrosu", "name": "Kayseri Devlet Tiyatrosu", "url": "https://kulturemeksen.org.tr/tr/sahne/kurum/devlet-tiyatrolari?sehir=Kayseri", "enabled": true},
+    {"key": "erciyes-universitesi", "name": "Erciyes Üniversitesi Etkinlikler", "url": "https://www.erciyes.edu.tr/tr/etkinlikler", "enabled": true},
+    {"key": "eru-yapay-zeka", "name": "ERÜ Yapay Zeka Kulübü", "url": "https://erciyesyapayzeka.com.tr/etkinlikler", "enabled": true},
+    {"key": "kayseri-buyuksehir", "name": "Kayseri Büyükşehir Belediyesi", "url": "https://www.kayseri.bel.tr/etkinlikler", "enabled": true},
+    {"key": "melikgazi-belediyesi", "name": "Melikgazi Belediyesi", "url": "https://www.melikgazi.bel.tr/etkinlikler", "enabled": true}
+  ],
+  "cinema_providers": ["siberofis", "cinefora"],
+  "libraries": true,
+  "excluded": [
+    {"name": "GençApp (gencapp.kayseri.bel.tr)", "reason": "Herkese açık API/JSON/RSS yok; açık veri portalında etkinlik veri seti yok. Belediyeden izin alınırsa eklenebilir."},
+    {"name": "kayseri.kutuphane.gov.tr", "reason": "robots.txt tüm otomatik erişimi yasaklıyor (Disallow: /)."},
+    {"name": "kayserietkinlik.net", "reason": "Kullanım koşulları izinsiz kopyalama ve dağıtımı yasaklıyor."},
+    {"name": "kayserimobil.com", "reason": "RSS yayımlıyor ancak kullanım koşulları otomatik araçlarla veri toplamayı yasaklıyor."},
+    {"name": "sanatcepte.gov.tr", "reason": "Kullanım şartları yazılı izinsiz çoğaltmayı yasaklıyor."},
+    {"name": "biletix.com", "reason": "İçerik JavaScript arkasında; açık veri veya besleme yok."},
+    {"name": "leylekapp.com", "reason": "Başka sitelerden derlenen ikincil liste; etkinlikler asıl mekan sitelerinden alınıyor."},
+    {"name": "kulturemeksen.org.tr/api/ (ICS ve afiş)", "reason": "robots.txt /api/ yolunu kapatıyor; yalnızca HTML sayfaları okunuyor."},
+    {"name": "cinemap.com.tr", "reason": "API ücretli aylık abonelik istiyor; yapay zeka botlarına salon sayfaları kapalı."},
+    {"name": "boxofficeturkiye.com", "reason": "Kullanım koşulları içeriğin yazılı izinsiz çoğaltılmasını ve yayınlanmasını yasaklıyor."},
+    {"name": "etkinlikayseri.com", "reason": "Kullanım sözleşmesi bot/scraper ile yetkisiz toplu erişimi yasaklıyor. Yazılı izin alınırsa eklenebilir."},
+    {"name": "iticket.com.tr", "reason": "Kullanım koşulları bot/robot yazılımlarını yasaklıyor."},
+    {"name": "beyazperde.com", "reason": "Kullanım koşulları otomatik yöntemlerle çok sayıda talebi yasaklıyor."},
+    {"name": "paribucineverse.com", "reason": "JavaScript uygulaması; koşullar sunucuları otomatik programlarla yüklemeyi kısıtlıyor."},
+    {"name": "biletinial.com, bubilet.com.tr, bilettakvimi.com, jollin.com.tr, biletino.com, passo.com.tr", "reason": "Ticari bilet platformları; otomatik veri kullanımına açık izin doğrulanamadı."},
+    {"name": "sinemalar.com", "reason": "Ticari içerik sitesi; verisinin yeniden yayınlanmasına açık izin yok."},
+    {"name": "talas.bel.tr", "reason": "Etkinlik sayfasındaki en yeni kayıtlar 2022 tarihli."},
+    {"name": "agu.edu.tr / od-tr.agu.edu.tr", "reason": "Yapılandırılmış güncel etkinlik listesi bulunamadı. AGÜ kulüpleri Etkinlik Öner formunu kullanabilir."},
+    {"name": "Instagram", "reason": "İzinsiz otomatik erişim yasak. Resmi API yalnızca hesabını bağlayan sahip için çalışır."}
+  ]
+}

@@ -1,0 +1,4299 @@
+{
+ "source": "kayseripulse-collector",
+ "version": 2,
+ "generated_at": "2026-12-10T14:59:49+03:00",
+ "sources": [
+  {
+   "key": "ekm",
+   "name": "Erciyes Kültür Merkezi",
+   "url": "https://erciyeskulturmerkezi.com/",
+   "ok": true,
+   "found": 53,
+   "upcoming": 18,
+   "error": null,
+   "last_success": "2026-12-10T14:59:49+03:00"
+  },
+  {
+   "key": "jjpub-kayseri",
+   "name": "JJ Pub Kayseri",
+   "url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlikler",
+   "ok": true,
+   "found": 8,
+   "upcoming": 8,
+   "error": null,
+   "last_success": "2026-12-10T14:59:49+03:00"
+  },
+  {
+   "key": "devlet-tiyatrosu",
+   "name": "Kayseri Devlet Tiyatrosu",
+   "url": "https://kulturemeksen.org.tr/tr/sahne/kurum/devlet-tiyatrolari?sehir=Kayseri",
+   "ok": true,
+   "found": 13,
+   "upcoming": 13,
+   "error": null,
+   "last_success": "2026-12-10T14:59:49+03:00"
+  },
+  {
+   "key": "erciyes-universitesi",
+   "name": "Erciyes Üniversitesi Etkinlikler",
+   "url": "https://www.erciyes.edu.tr/tr/etkinlikler",
+   "ok": true,
+   "found": 15,
+   "upcoming": 4,
+   "error": null,
+   "last_success": "2026-12-10T14:59:49+03:00"
+  },
+  {
+   "key": "eru-yapay-zeka",
+   "name": "ERÜ Yapay Zeka Kulübü",
+   "url": "https://erciyesyapayzeka.com.tr/etkinlikler",
+   "ok": true,
+   "found": 18,
+   "upcoming": 0,
+   "error": null,
+   "last_success": "2026-12-10T14:59:49+03:00"
+  },
+  {
+   "key": "kayseri-buyuksehir",
+   "name": "Kayseri Büyükşehir Belediyesi",
+   "url": "https://www.kayseri.bel.tr/etkinlikler",
+   "ok": true,
+   "found": 11,
+   "upcoming": 0,
+   "error": null,
+   "last_success": "2026-12-10T14:59:49+03:00"
+  },
+  {
+   "key": "melikgazi-belediyesi",
+   "name": "Melikgazi Belediyesi",
+   "url": "https://www.melikgazi.bel.tr/etkinlikler",
+   "ok": true,
+   "found": 12,
+   "upcoming": 0,
+   "error": null,
+   "last_success": "2026-12-10T14:59:49+03:00"
+  },
+  {
+   "key": "sinema-siberofis",
+   "name": "sinema.siberofis.com (Paribu Cineverse)",
+   "url": "https://sinema.siberofis.com",
+   "ok": true,
+   "found": 10,
+   "upcoming": 279,
+   "error": null,
+   "last_success": "2026-12-10T14:59:49+03:00"
+  },
+  {
+   "key": "sinema-cinefora",
+   "name": "Cinefora İldem Park",
+   "url": "https://cinefora.com.tr",
+   "ok": true,
+   "found": 5,
+   "upcoming": 23,
+   "error": null,
+   "last_success": "2026-12-10T14:59:49+03:00"
+  },
+  {
+   "key": "kutuphaneler",
+   "name": "Kütüphaneler (açık veri + resmi sayfalar)",
+   "url": "https://acikveri.kayseri.bel.tr/veri-seti/kayseri-kutuphaneler/31",
+   "ok": true,
+   "found": 27,
+   "upcoming": 15,
+   "error": null,
+   "last_success": "2026-12-10T14:59:49+03:00"
+  }
+ ],
+ "events": [
+  {
+   "external_id": "10463",
+   "name": "\"Sürdürülebilir Gelecek İçin; Su ve Su Analizleri\" Proje Açılış Dersi",
+   "category": "Kulüpler",
+   "place": "Fen Fakültesi Konferans Salonu",
+   "event_date": "2026-12-10",
+   "source_url": "https://www.erciyes.edu.tr/tr/etkinlik-detay/surdurulebilir-gelecek-icin-su-ve-su-analizleri-proje-acilis-dersi/10463",
+   "status": "scheduled",
+   "event_time": "10:00",
+   "organizer": "Erciyes Üniversitesi, Kayseri Üniversitesi",
+   "source_key": "erciyes-universitesi",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "leenanein-guzellik-kralicesi|2026-12-10|20:00",
+   "name": "Leenane'in Güzellik Kraliçesi",
+   "category": "Kültür",
+   "place": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi, Sahabiye Mah. İstasyon Cad. No:22/A Kocasinan",
+   "event_date": "2026-12-10",
+   "source_url": "https://kulturemeksen.org.tr/tr/sahne/eser/dt-leenanein-guzellik-kralicesi",
+   "status": "scheduled",
+   "event_time": "20:00",
+   "description": "İrlanda kırsalında 20 yıldır bir başlarına yaşayan bir anne ve kızın hikâyesi üzerinden, toplumsal normların bireyde oluşturduğu baskıyı, ezen-ezilen ilişkisini ve yalnızlık kavramlarını derinlemesine irdeler.",
+   "image": "https://tiyatroya.com/catalogue-media/1f41b09a-8390-4e9a-a542-11cbf093c07d.webp",
+   "organizer": "Kayseri Devlet Tiyatrosu",
+   "latitude": 38.725786,
+   "longitude": 35.485958,
+   "series": "leenanein-guzellik-kralicesi",
+   "source_key": "devlet-tiyatrosu",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1563",
+   "name": "Poizi",
+   "category": "Konserler",
+   "place": "EKM Oditoryum, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2026-12-10",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/poizi/2026/1563/",
+   "status": "scheduled",
+   "event_time": "21:00",
+   "description": "Poizi, özgün tarzı ve yüksek enerjili performanslarıyla yeni nesil rap sahnesinin dikkat çeken isimlerinden biri. Güçlü sahne enerjisi ve sevilen parçalarıyla dinleyicilerine unutulmaz bir konser deneyimi sunuyor. Etkinlik ayakta düzende gerçekleştirilecektir. Alan; sahneye olan yakınlığına göre Genel Giriş, Orta Bölüm, Ön Bölüm ve VIP olarak kademelendirilmiştir. Satın aldığınız bilet yalnızca seçtiğiniz bölüme giriş hakkı sağlar; tüm kategoriler ayaktadır ve numaralı oturma düzeni bulunmamaktadır. Her bölümde yerleşim, giriş sırasına göre yapılacaktır.",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/08/poizi.jpg",
+   "ticket_url": "https://www.bubilet.com.tr/kayseri/etkinlik/poizikonseri/seans/279293",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "leenanein-guzellik-kralicesi|2026-12-11|20:00",
+   "name": "Leenane'in Güzellik Kraliçesi",
+   "category": "Kültür",
+   "place": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi, Sahabiye Mah. İstasyon Cad. No:22/A Kocasinan",
+   "event_date": "2026-12-11",
+   "source_url": "https://kulturemeksen.org.tr/tr/sahne/eser/dt-leenanein-guzellik-kralicesi",
+   "status": "scheduled",
+   "event_time": "20:00",
+   "description": "İrlanda kırsalında 20 yıldır bir başlarına yaşayan bir anne ve kızın hikâyesi üzerinden, toplumsal normların bireyde oluşturduğu baskıyı, ezen-ezilen ilişkisini ve yalnızlık kavramlarını derinlemesine irdeler.",
+   "image": "https://tiyatroya.com/catalogue-media/1f41b09a-8390-4e9a-a542-11cbf093c07d.webp",
+   "organizer": "Kayseri Devlet Tiyatrosu",
+   "latitude": 38.725786,
+   "longitude": 35.485958,
+   "series": "leenanein-guzellik-kralicesi",
+   "source_key": "devlet-tiyatrosu",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1624",
+   "name": "Nükhet Duru",
+   "category": "Konserler",
+   "place": "EKM Oditoryum, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2026-12-11",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/nukhet-duru/2026/1624/",
+   "status": "scheduled",
+   "event_time": "21:00",
+   "description": "Türk Pop Müziği’nin en ikonik isimlerinden Nükhet Duru, güçlü yorumu, benzersiz sahne enerjisi ve sürprizleriyle şehrinizde! Bir dönemin ruhunu taşıyan, hepimizin hayat yolculuğuna eşlik eden şarkılar; Nükhet Duru’nun muhteşem sahnesiyle geçmişten bugüne uzanan bir müzik yolculuğuna dönüşüyor. Bu özel gecede Nükhet Duru, yalnızca geçmişin sevilen şarkılarını değil; farklı dönemlerden seçtiği zengin ve her sahnesinde yenilenen repertuvarıyla müziğinin tüm renklerini sahneye taşıyacak, BAMBAŞKA BİR NÜKHET DURU sahnede hayat bulacak. Tanıdık bir melodiyle zamanda yolculuk yapmak, sevdiğimiz şarkıları hep birlikte söylemek için buluşuyoruz!",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/09/nukhet.jpg",
+   "ticket_url": "https://www.bubilet.com.tr/kayseri/etkinlik/nukhet-duru?srsltid=AU7gw4VycrNR8AINXlem_tYzJksX2qxHX0Dcpajv1BNyTguumY9iH4dV",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "DV25L",
+   "name": "Özge Öztimur",
+   "category": "Konserler",
+   "place": "JJ Pub Kayseri, Wyndham Grand Otel - Gevher Nesibe Mah. İstasyon Cad. No: 3, Kocasinan",
+   "event_date": "2026-12-11",
+   "source_url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlik/DV25L/ozge-oztimur/2026-12-11",
+   "status": "scheduled",
+   "event_time": "22:30",
+   "description": "Özge Öztimur · 11 Aralık Cuma 22:30 · JJ Pub Kayseri. Özge Öztimur JJ Pub Kayseri sahnesinde!",
+   "image": "https://jjticketingstorage.blob.core.windows.net/content/5f19fd8f-c2e4-4e85-9268-1af9e3b2d507.jpg",
+   "ticket_url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlik/DV25L/ozge-oztimur/2026-12-11",
+   "price": 684,
+   "organizer": "Jolly Joker",
+   "latitude": 38.72343765744171,
+   "longitude": 35.48624508168726,
+   "source_key": "jjpub-kayseri",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "leenanein-guzellik-kralicesi|2026-12-12|15:00",
+   "name": "Leenane'in Güzellik Kraliçesi",
+   "category": "Kültür",
+   "place": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi, Sahabiye Mah. İstasyon Cad. No:22/A Kocasinan",
+   "event_date": "2026-12-12",
+   "source_url": "https://kulturemeksen.org.tr/tr/sahne/eser/dt-leenanein-guzellik-kralicesi",
+   "status": "scheduled",
+   "event_time": "15:00",
+   "description": "İrlanda kırsalında 20 yıldır bir başlarına yaşayan bir anne ve kızın hikâyesi üzerinden, toplumsal normların bireyde oluşturduğu baskıyı, ezen-ezilen ilişkisini ve yalnızlık kavramlarını derinlemesine irdeler.",
+   "image": "https://tiyatroya.com/catalogue-media/1f41b09a-8390-4e9a-a542-11cbf093c07d.webp",
+   "organizer": "Kayseri Devlet Tiyatrosu",
+   "latitude": 38.725786,
+   "longitude": 35.485958,
+   "series": "leenanein-guzellik-kralicesi",
+   "source_key": "devlet-tiyatrosu",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "leenanein-guzellik-kralicesi|2026-12-12|20:00",
+   "name": "Leenane'in Güzellik Kraliçesi",
+   "category": "Kültür",
+   "place": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi, Sahabiye Mah. İstasyon Cad. No:22/A Kocasinan",
+   "event_date": "2026-12-12",
+   "source_url": "https://kulturemeksen.org.tr/tr/sahne/eser/dt-leenanein-guzellik-kralicesi",
+   "status": "scheduled",
+   "event_time": "20:00",
+   "description": "İrlanda kırsalında 20 yıldır bir başlarına yaşayan bir anne ve kızın hikâyesi üzerinden, toplumsal normların bireyde oluşturduğu baskıyı, ezen-ezilen ilişkisini ve yalnızlık kavramlarını derinlemesine irdeler.",
+   "image": "https://tiyatroya.com/catalogue-media/1f41b09a-8390-4e9a-a542-11cbf093c07d.webp",
+   "organizer": "Kayseri Devlet Tiyatrosu",
+   "latitude": 38.725786,
+   "longitude": 35.485958,
+   "series": "leenanein-guzellik-kralicesi",
+   "source_key": "devlet-tiyatrosu",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "EI81V",
+   "name": "Gizem Aktaş",
+   "category": "Konserler",
+   "place": "JJ Pub Kayseri, Wyndham Grand Otel - Gevher Nesibe Mah. İstasyon Cad. No: 3, Kocasinan",
+   "event_date": "2026-12-12",
+   "source_url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlik/EI81V/gizem-aktas/2026-12-12",
+   "status": "scheduled",
+   "event_time": "22:30",
+   "description": "Gizem Aktaş · 12 Aralık Cumartesi 22:30 · JJ Pub Kayseri. Gizem Aktaş JJ Pub Kayseri…",
+   "image": "https://jjticketingstorage.blob.core.windows.net/content/a4aef6cc-a659-4f1a-a404-66eb3456e51b.png",
+   "ticket_url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlik/EI81V/gizem-aktas/2026-12-12",
+   "price": 684,
+   "organizer": "Jolly Joker",
+   "latitude": 38.72343765744171,
+   "longitude": 35.48624508168726,
+   "source_key": "jjpub-kayseri",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1569",
+   "name": "Wegh",
+   "category": "Konserler",
+   "place": "EKM Oditoryum, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2026-12-13",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/wegh/2026/1569/",
+   "status": "scheduled",
+   "event_time": "21:00",
+   "description": "WEGH, enerjisi yüksek sahne performansı ve sevilen parçalarıyla Erciyes Kültür Merkezi’nde! Müziğin ritmine kapılacağın unutulmaz bir konser gecesi için yerini şimdiden ayır. 🎤🔥",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/08/wegh-576987.webp",
+   "ticket_url": "https://www.bubilet.com.tr/kayseri/etkinlik/--wegh-konseri-/seans/277626/bilet/780017",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "10465",
+   "name": "UFEST",
+   "category": "Kulüpler",
+   "place": "Sabancı Kültür Sitesi",
+   "event_date": "2026-12-14",
+   "source_url": "https://www.erciyes.edu.tr/tr/etkinlik-detay/ufest/10465",
+   "status": "scheduled",
+   "event_time": "13:00",
+   "organizer": "T.C. Ulaştırma ve Altyapı Bakanlığı",
+   "source_key": "erciyes-universitesi",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "golgenin-cani|2026-12-15|11:00",
+   "name": "Gölgenin Canı",
+   "category": "Kültür",
+   "place": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi, Sahabiye Mah. İstasyon Cad. No:22/A Kocasinan",
+   "event_date": "2026-12-15",
+   "source_url": "https://kulturemeksen.org.tr/tr/sahne/eser/dt-golgenin-cani",
+   "status": "scheduled",
+   "event_time": "11:00",
+   "description": "Hepimizin yüzyıllardır tanıdığı Karagöz ile Hacivat canlansaydı neler olurdu? Yanlış bir dilek yüzünden yeryüzüne düşen Karagöz ile Hacivat insanoğluyla tanışır. Geleneksel Türk tiyatrosunun motifleriyle renklenen oyunumuzda bir de Binbirkılık çıkacaktır karşılarına. Karagöz ile Hacivat bu yorucu maceradan sonra yeniden gölgeye dönebilecek mi? Hep beraber görelim...",
+   "image": "https://tiyatroya.com/catalogue-media/df85a28a-1c54-4a29-b204-1430af028dbf.webp",
+   "ticket_url": "https://www.biletinial.com/tr-tr/tiyatro/golgenin-cani-kayseri-dt",
+   "organizer": "Kayseri Devlet Tiyatrosu",
+   "latitude": 38.725786,
+   "longitude": 35.485958,
+   "series": "golgenin-cani",
+   "source_key": "devlet-tiyatrosu",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1626",
+   "name": "Birsen Tezer",
+   "category": "Konserler",
+   "place": "EKM Oditoryum, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2026-12-15",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/birsen-tezer-bulent-ortacgil/2026/1626/",
+   "status": "scheduled",
+   "event_time": "21:00",
+   "description": "Birsen Tezer’in insanın içine işleyen ses tınısıyla yıllarca hafızalardan silinmeyecek bir sahne performansına şahit olacaksın! Sen de bu gecede yer almak istiyorsan, bu gece için yerini ayırtmayı unutma!",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/09/birsen-tezer-konser-11963.jpg",
+   "ticket_url": "https://www.bubilet.com.tr/kayseri/etkinlik/birsen-tezer-konseri",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "kayip-renkler|2026-12-16|11:00",
+   "name": "Kayıp Renkler",
+   "category": "Kültür",
+   "place": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi, Sahabiye Mah. İstasyon Cad. No:22/A Kocasinan",
+   "event_date": "2026-12-16",
+   "source_url": "https://kulturemeksen.org.tr/tr/sahne/eser/dt-kayip-renkler",
+   "status": "scheduled",
+   "event_time": "11:00",
+   "description": "Dünyanın renklere, renklerin de birbirine ihtiyacı var. Ama Çılgın Profesör renk özlerini alıp sadece kendi dünyası renkli olsun ister. Renkler ise özlerini geri almak için hep birlikte maceralı bir yolculuğa çıkar. Bakalım kayıp renkler, dünyalarını tekrar renklendirebilecekler mi?",
+   "image": "https://tiyatroya.com/catalogue-media/77616f6e-8acf-49d8-acbd-234eb760008e.webp",
+   "ticket_url": "https://www.biletinial.com/tr-tr/tiyatro/kayip-renkler-dt",
+   "organizer": "Kayseri Devlet Tiyatrosu",
+   "latitude": 38.725786,
+   "longitude": 35.485958,
+   "series": "kayip-renkler",
+   "source_key": "devlet-tiyatrosu",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "SJ67C",
+   "name": "Cihan Mürtezaoğlu",
+   "category": "Konserler",
+   "place": "JJ Pub Kayseri, Wyndham Grand Otel - Gevher Nesibe Mah. İstasyon Cad. No: 3, Kocasinan",
+   "event_date": "2026-12-16",
+   "source_url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlik/SJ67C/cihan-murtezaoglu/2026-12-16",
+   "status": "scheduled",
+   "event_time": "22:30",
+   "description": "Cihan Mürtezaoğlu · 16 Aralık Çarşamba 22:30 · JJ Pub Kayseri. Cihan Mürtezaoğlu JJ Pub…",
+   "image": "https://jjticketingstorage.blob.core.windows.net/content/4756036f-f6ed-4535-b6f7-ec0691603d6e.png",
+   "ticket_url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlik/SJ67C/cihan-murtezaoglu/2026-12-16",
+   "price": 570,
+   "organizer": "Jolly Joker",
+   "latitude": 38.72343765744171,
+   "longitude": 35.48624508168726,
+   "source_key": "jjpub-kayseri",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "10461",
+   "name": "Havacılık ve Uzay Bilimleri Fakültesi Öğrenci Sempozyumu",
+   "category": "Kulüpler",
+   "place": "Erciyes Üniversitesi Nuri -Zekiye Has Enstitüler Binası, Zemin Kat, Konferans Salonu",
+   "event_date": "2026-12-17",
+   "source_url": "https://www.erciyes.edu.tr/tr/etkinlik-detay/havacilik-ve-uzay-bilimleri-fakultesi-ogrenci-sempozyumu/10461",
+   "status": "scheduled",
+   "event_time": "09:30",
+   "organizer": "Fen Bilimleri Enstitüsü",
+   "source_key": "erciyes-universitesi",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "10464",
+   "name": "Kayseri'nin Yetiştirdiği Anadolu Hikayeciliğinin Önemli İsimlerinden Biri: Emir KALKAN\"",
+   "category": "Kulüpler",
+   "place": "Melikgazi Sanat Merkezi",
+   "event_date": "2026-12-18",
+   "source_url": "https://www.erciyes.edu.tr/tr/etkinlik-detay/kayserinin-yetistirdigi-anadolu-hikayeciliginin-onemli-isimlerinden-biri-emir-kalkan/10464",
+   "status": "scheduled",
+   "event_time": "19:00",
+   "organizer": "Sosyal Bilimler Enstitüsü, Türkiye Yazarlar Birliği Kayseri Şubesi",
+   "source_key": "erciyes-universitesi",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1629",
+   "name": "Selami Şahin",
+   "category": "Konserler",
+   "place": "EKM Oditoryum, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2026-12-18",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/selami-sahin/2026/1629/",
+   "status": "scheduled",
+   "event_time": "21:00",
+   "description": "Selami Şahin, yıllara damga vuran unutulmaz şarkıları ve eşsiz yorumuyla Erciyes Kültür Merkezi’nde müzikseverlerle buluşuyor. Nostalji, duygu ve müzik dolu özel bir gece için siz de yerinizi alın.",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/09/selami.jpg",
+   "ticket_url": "https://www.bubilet.com.tr/kayseri/etkinlik/selami-sahin-konseri-/seans/292281?srsltid=AU7gw4XM7SDgE2c8dDgrn47Z8MUCQewHrmfEUcr_tLT9vjJ1Vd0pgGIj",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "CN98N",
+   "name": "Özge Öztimur",
+   "category": "Konserler",
+   "place": "JJ Pub Kayseri, Wyndham Grand Otel - Gevher Nesibe Mah. İstasyon Cad. No: 3, Kocasinan",
+   "event_date": "2026-12-18",
+   "source_url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlik/CN98N/ozge-oztimur/2026-12-18",
+   "status": "scheduled",
+   "event_time": "22:30",
+   "description": "Özge Öztimur · 18 Aralık Cuma 22:30 · JJ Pub Kayseri. Özge Öztimur JJ Pub Kayseri sahnesinde!",
+   "image": "https://jjticketingstorage.blob.core.windows.net/content/86247040-f277-4ed8-b641-2ffc3f16c345.jpg",
+   "ticket_url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlik/CN98N/ozge-oztimur/2026-12-18",
+   "price": 684,
+   "organizer": "Jolly Joker",
+   "latitude": 38.72343765744171,
+   "longitude": 35.48624508168726,
+   "source_key": "jjpub-kayseri",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1538",
+   "name": "Seksendört",
+   "category": "Konserler",
+   "place": "EKM Oditoryum, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2026-12-19",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/seksendort-2/2026/1538/",
+   "status": "scheduled",
+   "event_time": "20:30",
+   "description": "Tuna Velibaşoğlu, Arif Erdem Ocak, İsmail Okan Özen ve baterist Serter Karadeniz’den oluşan grup, 1999’da kuruldu. Müzik hayatına yabancı grupların İngilizce Nu Metal ve Rapcore düzenlemelerini icra ederek başlayan grup daha sonra Türkçe besteler ve düzenlemeler yaptı. 2004’te Doğan Umut Dal’ın gruptan ayrılması ve İsmail Okan Özen’in katılımıyla grup son halini aldı. Hazırladıkları demoları ücretsiz olarak dinleyicileri ile paylaşan grup, 2005’te ilk stüdyo albümü Seksendört ile tanınmaya başlandı. Grup 2012 yılı Türkiye Müzik Ödülleri ‘nde yılın grubu seçildi. Seksendört’ün en sevilen şarkılarına eşlik ederim diyorsan Unutma bu bilet senin…",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/02/seksendort-img.jpg",
+   "ticket_url": "https://www.biletix.com/performance/5ADBV/001/TURKIYE/tr",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "QT08K",
+   "name": "Yezdan Şahin",
+   "category": "Konserler",
+   "place": "JJ Pub Kayseri, Wyndham Grand Otel - Gevher Nesibe Mah. İstasyon Cad. No: 3, Kocasinan",
+   "event_date": "2026-12-19",
+   "source_url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlik/QT08K/yezdan-sahin/2026-12-19",
+   "status": "scheduled",
+   "event_time": "22:30",
+   "description": "Yezdan Şahin · 19 Aralık Cumartesi 22:30 · JJ Pub Kayseri. Yezdan Şahin JJ Pub Kayseri…",
+   "image": "https://jjticketingstorage.blob.core.windows.net/content/12519770-69b8-4b57-8f38-6da217464349.png",
+   "ticket_url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlik/QT08K/yezdan-sahin/2026-12-19",
+   "price": 684,
+   "organizer": "Jolly Joker",
+   "latitude": 38.72343765744171,
+   "longitude": 35.48624508168726,
+   "source_key": "jjpub-kayseri",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1497",
+   "name": "Melis Fis",
+   "category": "Konserler",
+   "place": "EKM Oditoryum, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2026-12-20",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/melis-fis/2026/1497/",
+   "status": "scheduled",
+   "event_time": "17:00",
+   "description": "Türk pop müziğinin genç ve başarılı isimlerinden Melis Fis, “Gülü Sevdim Dikeni Battı”, “Misket”, “Uyku Yok”, “Bi Ömür Daha” ve “Yat Kalk Dua Et” gibi hitleriyle unutulmaz bir geceye imza atacak. Duygusal sözleri, güçlü sesi ve sahnedeki samimi enerjisiyle dikkat çeken sanatçı, müzikseverlere hem duygusal hem coşkulu anlar yaşatacak.",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/05/melis-fis-bkm-202646172457a91112eab1ac4f6088965af59a0a7980.png",
+   "ticket_url": "https://www.bubilet.com.tr/kayseri/etkinlik/melis-fis--konseri/seans/245719",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "kafesten-bir-kus-uctu|2026-12-22|20:00",
+   "name": "Kafesten Bir Kuş Uçtu",
+   "category": "Kültür",
+   "place": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi, Sahabiye Mah. İstasyon Cad. No:22/A Kocasinan",
+   "event_date": "2026-12-22",
+   "source_url": "https://kulturemeksen.org.tr/tr/sahne/eser/dt-kafesten-bir-kus-uctu",
+   "status": "scheduled",
+   "event_time": "20:00",
+   "image": "https://tiyatroya.com/catalogue-media/6cb21765-c15f-4014-a523-6be3b0657249.webp",
+   "ticket_url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
+   "organizer": "Kayseri Devlet Tiyatrosu",
+   "latitude": 38.725786,
+   "longitude": 35.485958,
+   "series": "kafesten-bir-kus-uctu",
+   "source_key": "devlet-tiyatrosu",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "kafesten-bir-kus-uctu|2026-12-23|20:00",
+   "name": "Kafesten Bir Kuş Uçtu",
+   "category": "Kültür",
+   "place": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi, Sahabiye Mah. İstasyon Cad. No:22/A Kocasinan",
+   "event_date": "2026-12-23",
+   "source_url": "https://kulturemeksen.org.tr/tr/sahne/eser/dt-kafesten-bir-kus-uctu",
+   "status": "scheduled",
+   "event_time": "20:00",
+   "image": "https://tiyatroya.com/catalogue-media/6cb21765-c15f-4014-a523-6be3b0657249.webp",
+   "ticket_url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
+   "organizer": "Kayseri Devlet Tiyatrosu",
+   "latitude": 38.725786,
+   "longitude": 35.485958,
+   "series": "kafesten-bir-kus-uctu",
+   "source_key": "devlet-tiyatrosu",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1655",
+   "name": "Kerimcan Durmaz",
+   "category": "Konserler",
+   "place": "EKM Oditoryum, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2026-12-23",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/kerimcan-durmaz/2026/1655/",
+   "status": "scheduled",
+   "event_time": "21:00",
+   "description": "Kerimcan Durmaz, enerjisi yüksek performansı ve sevilen şarkılarıyla unutulmaz bir gece için sahnede!",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/11/kerimcan-durmaz-konseri-20261028155721537-3e337b85cab8.avif",
+   "ticket_url": "https://www.bubilet.com.tr/kayseri/etkinlik/kerimcan-durmaz-konseri-",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "kafesten-bir-kus-uctu|2026-12-24|20:00",
+   "name": "Kafesten Bir Kuş Uçtu",
+   "category": "Kültür",
+   "place": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi, Sahabiye Mah. İstasyon Cad. No:22/A Kocasinan",
+   "event_date": "2026-12-24",
+   "source_url": "https://kulturemeksen.org.tr/tr/sahne/eser/dt-kafesten-bir-kus-uctu",
+   "status": "scheduled",
+   "event_time": "20:00",
+   "image": "https://tiyatroya.com/catalogue-media/6cb21765-c15f-4014-a523-6be3b0657249.webp",
+   "ticket_url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
+   "organizer": "Kayseri Devlet Tiyatrosu",
+   "latitude": 38.725786,
+   "longitude": 35.485958,
+   "series": "kafesten-bir-kus-uctu",
+   "source_key": "devlet-tiyatrosu",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1552",
+   "name": "Melek Mosso",
+   "category": "Konserler",
+   "place": "EKM Oditoryum, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2026-12-24",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/melek-mosso/2026/1552/",
+   "status": "scheduled",
+   "event_time": "20:30",
+   "description": "“ Melek Mosso gelse de dinlesek” diyenlerdenseniz bu etkinlik tam size göre! Melek Mosso, şehrine geliyor. Son çıkardığı “Hayatım Kaymış” ile beğeni toplayan Melek Mosso, sahne performansıyla da izleyicisine keyifli bir akşam yaşatacak!",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/07/melek-mosso-konseri-72412.webp",
+   "ticket_url": "https://www.bubilet.com.tr/kayseri/etkinlik/melek--mosso--konseri/seans/269631",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "kafesten-bir-kus-uctu|2026-12-25|20:00",
+   "name": "Kafesten Bir Kuş Uçtu",
+   "category": "Kültür",
+   "place": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi, Sahabiye Mah. İstasyon Cad. No:22/A Kocasinan",
+   "event_date": "2026-12-25",
+   "source_url": "https://kulturemeksen.org.tr/tr/sahne/eser/dt-kafesten-bir-kus-uctu",
+   "status": "scheduled",
+   "event_time": "20:00",
+   "image": "https://tiyatroya.com/catalogue-media/6cb21765-c15f-4014-a523-6be3b0657249.webp",
+   "ticket_url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
+   "organizer": "Kayseri Devlet Tiyatrosu",
+   "latitude": 38.725786,
+   "longitude": 35.485958,
+   "series": "kafesten-bir-kus-uctu",
+   "source_key": "devlet-tiyatrosu",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1646",
+   "name": "Emre Fel",
+   "category": "Konserler",
+   "place": "EKM Oditoryum, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2026-12-25",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/emre-fel/2026/1646/",
+   "status": "scheduled",
+   "event_time": "21:00",
+   "description": "Son günlerin yükselen ismi Emre Fel hayranlarının karşısında olacak. Yayımladığı şarkıları ile milyonlar tıklanarak günden güne takipçi kitlesini arttıran, Yeni Anadolu’nun başarılı temsilcisi Emre Fel, 2024 yılında yayımladığı VEDA TÜRKÜSÜ albümü ve “Merhabalar”, “Senden Güzeli Mi Var”, “Yar Bensiz” gibi viral hitleri ardından hayranlarından gelen yoğun istek üzerine konserlerine hız kesmeden devam ediyor. Başarılı sanatçıyı canlı performansıyla izlemek için konseri kaçırma.",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/10/emre-fel.jpg",
+   "ticket_url": "https://www.bubilet.com.tr/kayseri/etkinlik/emre-fel-?srsltid=AU7gw4Xo5wwgItGcCUKPkEUdAL7MaZdVsNp2ZzX2ODH5hcfqohwcxbfj",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "PA91T",
+   "name": "Alper Tunga",
+   "category": "Konserler",
+   "place": "JJ Pub Kayseri, Wyndham Grand Otel - Gevher Nesibe Mah. İstasyon Cad. No: 3, Kocasinan",
+   "event_date": "2026-12-25",
+   "source_url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlik/PA91T/alper-tunga/2026-12-25",
+   "status": "scheduled",
+   "event_time": "22:30",
+   "description": "Alper Tunga · 25 Aralık Cuma 22:30 · JJ Pub Kayseri. Alper Tunga JJ Pub Kayseri sahnesinde!",
+   "image": "https://jjticketingstorage.blob.core.windows.net/content/d3ebaa32-834e-4b0f-a284-b269463415d0.png",
+   "ticket_url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlik/PA91T/alper-tunga/2026-12-25",
+   "price": 684,
+   "organizer": "Jolly Joker",
+   "latitude": 38.72343765744171,
+   "longitude": 35.48624508168726,
+   "source_key": "jjpub-kayseri",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "kafesten-bir-kus-uctu|2026-12-26|15:00",
+   "name": "Kafesten Bir Kuş Uçtu",
+   "category": "Kültür",
+   "place": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi, Sahabiye Mah. İstasyon Cad. No:22/A Kocasinan",
+   "event_date": "2026-12-26",
+   "source_url": "https://kulturemeksen.org.tr/tr/sahne/eser/dt-kafesten-bir-kus-uctu",
+   "status": "scheduled",
+   "event_time": "15:00",
+   "image": "https://tiyatroya.com/catalogue-media/6cb21765-c15f-4014-a523-6be3b0657249.webp",
+   "ticket_url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
+   "organizer": "Kayseri Devlet Tiyatrosu",
+   "latitude": 38.725786,
+   "longitude": 35.485958,
+   "series": "kafesten-bir-kus-uctu",
+   "source_key": "devlet-tiyatrosu",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "kafesten-bir-kus-uctu|2026-12-26|20:00",
+   "name": "Kafesten Bir Kuş Uçtu",
+   "category": "Kültür",
+   "place": "Kayseri Devlet Tiyatrosu Müdürlüğü Sahnesi, Sahabiye Mah. İstasyon Cad. No:22/A Kocasinan",
+   "event_date": "2026-12-26",
+   "source_url": "https://kulturemeksen.org.tr/tr/sahne/eser/dt-kafesten-bir-kus-uctu",
+   "status": "scheduled",
+   "event_time": "20:00",
+   "image": "https://tiyatroya.com/catalogue-media/6cb21765-c15f-4014-a523-6be3b0657249.webp",
+   "ticket_url": "https://biletinial.com/tr-tr/tiyatro/kafesten-bir-kus-uctu-kayseri-dt",
+   "organizer": "Kayseri Devlet Tiyatrosu",
+   "latitude": 38.725786,
+   "longitude": 35.485958,
+   "series": "kafesten-bir-kus-uctu",
+   "source_key": "devlet-tiyatrosu",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1557",
+   "name": "Cem Adrian",
+   "category": "Konserler",
+   "place": "EKM Oditoryum, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2026-12-26",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/cem-adrian-2/2026/1557/",
+   "status": "scheduled",
+   "event_time": "20:30",
+   "description": "“Her şey bir sesle başlar…” Duygusu, yorumu ve sahne enerjisiyle Cem Adrian , bu gece hafızalara kazınacak.",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/03/cem-adrian.jpg",
+   "ticket_url": "https://biletinial.com/tr-tr/muzik/cem-adrian-konseri",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "agustos-parki|2026-12-27|14:00",
+   "name": "Ağustos Parkı",
+   "category": "Kültür",
+   "place": "Kayseri DT Fuaye, Sahabiye Mah. İstasyon Cad. No:22/A Kocasinan",
+   "event_date": "2026-12-27",
+   "source_url": "https://kulturemeksen.org.tr/tr/sahne/eser/dt-agustos-parki",
+   "status": "scheduled",
+   "event_time": "14:00",
+   "description": "Filozof Çocuklar Projesi bünyesinde kaleme alınan Ağustos Parkı oyunu, okul öncesi çocuklar ile birlikte Ağustos Böceği ve Karınca masalını interaktif olarak yeniden düşünmeye davet ediyor! Orhan M. Arıburnu’nun o ünlü şiirinde de ifade ettiği gibi: “Karıncalar atlara binmiş Arılar bal yapıyor kovanda Bir sağır dünya üzeri Herkes kendi avında Sen sadece şiir yaz Aziz böcek, Ağustosböceği”",
+   "image": "https://tiyatroya.com/catalogue-media/b64bd6fb-af26-475f-b729-7b79c36e6a1f.webp",
+   "ticket_url": "https://biletinial.com/tr-tr/tiyatro/agustos-parki-dt",
+   "organizer": "Kayseri Devlet Tiyatrosu",
+   "latitude": 38.725786,
+   "longitude": 35.485958,
+   "series": "agustos-parki",
+   "source_key": "devlet-tiyatrosu",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1653",
+   "name": "Perma",
+   "category": "Konserler",
+   "place": "EKM Oditoryum, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2026-12-27",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/perma/2026/1653/",
+   "status": "scheduled",
+   "event_time": "20:30",
+   "description": "PERMAVERSE turnesi başlıyor! 🎸🪐",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/11/perma-20261102165539912-56e634c15694.avif",
+   "ticket_url": "https://www.bubilet.com.tr/kayseri/etkinlik/perma?srsltid=AYCX9vIu8XfoonxCiIK2ybwK3n_6MIIgUwPc3AuSEOXa3zeXBSgyKKvn",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "ZK01Z",
+   "name": "Arzu Akdaş Yıldız Tilbe Şarkıları",
+   "category": "Konserler",
+   "place": "JJ Pub Kayseri, Wyndham Grand Otel - Gevher Nesibe Mah. İstasyon Cad. No: 3, Kocasinan",
+   "event_date": "2026-12-30",
+   "source_url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlik/ZK01Z/arzu-akdas-yildiz-tilbe-sarkilari/2026-12-30",
+   "status": "scheduled",
+   "event_time": "22:30",
+   "description": "Arzu Akdaş Yıldız Tilbe Şarkıları · 30 Aralık Çarşamba 22:30 · JJ Pub Kayseri. Arzu Akdaş JJ…",
+   "image": "https://jjticketingstorage.blob.core.windows.net/content/b1b9b94d-7f15-4dfb-a3da-3f729a5c4162.png",
+   "ticket_url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlik/ZK01Z/arzu-akdas-yildiz-tilbe-sarkilari/2026-12-30",
+   "price": 342,
+   "organizer": "Jolly Joker",
+   "latitude": 38.72343765744171,
+   "longitude": 35.48624508168726,
+   "source_key": "jjpub-kayseri",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "OH49C",
+   "name": "Yezdan Şahin",
+   "category": "Konserler",
+   "place": "JJ Pub Kayseri, Wyndham Grand Otel - Gevher Nesibe Mah. İstasyon Cad. No: 3, Kocasinan",
+   "event_date": "2026-12-31",
+   "source_url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlik/OH49C/yezdan-sahin/2026-12-31",
+   "status": "scheduled",
+   "event_time": "22:30",
+   "description": "Yezdan Şahin · 31 Aralık Perşembe 22:30 · JJ Pub Kayseri. Yezdan Şahin JJ Pub Kayseri…",
+   "image": "https://jjticketingstorage.blob.core.windows.net/content/c5d0469d-a3f5-40fa-b03b-987c99ac0440.png",
+   "ticket_url": "https://jjpubkayseri.jollyjoker.com.tr/etkinlik/OH49C/yezdan-sahin/2026-12-31",
+   "organizer": "Jolly Joker",
+   "latitude": 38.72343765744171,
+   "longitude": 35.48624508168726,
+   "source_key": "jjpub-kayseri",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1650",
+   "name": "Teoman",
+   "category": "Konserler",
+   "place": "EKM Oditoryum, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2027-01-08",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/teoman-2/2026/1650/",
+   "status": "scheduled",
+   "event_time": "21:00",
+   "description": "Milenyumun en popüler Türk rock seslerinden biri olan Teoman, güçlü ancak kırılgan karakterlerinin, bazen komik, çoğunlukla trajik, sıradan ama büyülü hikayelerini anlattığı şarkı sözleriyle tanınır. Teoman, çoğu şarkısının ortak teması yalnızlığın ve herhangi bir insanla giderilmesi mümkün olmayan bir boşluğun, varoluşsal problemlerin kaynağı da olan büyük şehir hayatının adeta sesi olur şarkılarıyla. Kendisinin ifadesiyle, bir “müzikal persona” yaratmaya çalıştı ve hep o karakterin hikayelerini anlattı.",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/10/teo.jpg",
+   "ticket_url": "https://www.passo.com.tr/tr/etkinlik/teoman-kayseri-erciyes-kultur-merkezi/13772324",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1588",
+   "name": "Çakal",
+   "category": "Konserler",
+   "place": "EKM Oditoryum, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2027-01-14",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/cakal/2026/1588/",
+   "status": "scheduled",
+   "event_time": "21:00",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/09/IMG_6921.jpeg",
+   "ticket_url": "https://www.bubilet.com.tr/kayseri/etkinlik/cakal--konseri/seans/296106",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1524",
+   "name": "Yung Ouzo",
+   "category": "Konserler",
+   "place": "EKM Oditoryum, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2027-01-15",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/yung-ouzo/2026/1524/",
+   "status": "scheduled",
+   "event_time": "20:00",
+   "description": "“Peki Peki” şarkısıyla kendinden söz ettirdi; “Jetgiller”, “Matmazel” gibi işlerle geniş kitlelere ulaştı. Hip-hop’ı yeni ufuklara taşıyan Ouzo, sevenleriyle buluşuyor.",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/07/yung-ouzo.jpg",
+   "ticket_url": "https://www.bubilet.com.tr/kayseri/etkinlik/yung-ouzo-konseri-/seans/267269",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1659",
+   "name": "7 Kocalı Hürmüz",
+   "category": "Kültür",
+   "place": "Çok Amaçlı Salon, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2027-01-22",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/7-kocali-hurmuz/2026/1659/",
+   "status": "scheduled",
+   "event_time": "20:00",
+   "description": "7 Kocalı Hürmüz 22 Ocak 2027 Cuma akşamı Kayseri Erciyes Kültür Merkezi’nde sevenleriyle buluşuyor.",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/11/7-kocali.webp",
+   "ticket_url": "https://www.passo.com.tr/tr/etkinlik/7kocali-hurmuz-kayseri-erciyes-kultur-merkezi/14046319",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1592",
+   "name": "Gökhan Türkmen",
+   "category": "Konserler",
+   "place": "EKM Oditoryum, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2027-02-03",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/gokhan-turkmen-2/2026/1592/",
+   "status": "scheduled",
+   "event_time": "20:30",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/04/gokhan-turkmen-konseri-98273.jpg",
+   "ticket_url": "https://www.bubilet.com.tr/kayseri/etkinlik/gokhan-turkmen-konseri/seans/314257",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  },
+  {
+   "external_id": "1593",
+   "name": "Mevlan Kurtishi",
+   "category": "Konserler",
+   "place": "EKM Oditoryum, Erciyes Kültür Merkezi, Köşk Mah. Talas Blv. No:65 Melikgazi",
+   "event_date": "2027-02-06",
+   "source_url": "https://erciyeskulturmerkezi.com/etkinlik/mevlan-kurtishi/2026/1593/",
+   "status": "scheduled",
+   "event_time": "20:00",
+   "description": "MEVLAN KURTISHI – Maneviyatın Ezgilerle Buluştuğu Özel Bir Gece Güçlü sesi, gönüllere dokunan yorumları ve manevi derinliğiyle geniş bir dinleyici kitlesine ulaşan Mevlan Kurtishi, Erciyes Kültür Merkezi’nde sevenleriyle buluşuyor! İlahileri ve etkileyici yorumlarıyla tanınan Mevlan Kurtishi, geleneksel manevi ezgileri kendine özgü üslubuyla dinleyicilerine sunuyor. Huzurun, duygunun ve maneviyatın bir araya geleceği bu özel programda, dinleyicileri kalplere dokunan eserlerle unutulmaz bir atmosfer bekliyor. Ruhunuza dokunacak, gönlünüzde iz bırakacak bu anlamlı buluşmaya siz de davetlisiniz.",
+   "image": "https://erciyeskulturmerkezi.com/wp-content/uploads/2026/02/mevlan-ilahi.jpg",
+   "ticket_url": "https://makamevents.com/product/mevlan-kurtishi-live-in-kayseri/",
+   "organizer": "Erciyes Kültür Merkezi",
+   "latitude": 38.698991,
+   "longitude": 35.529523,
+   "source_key": "ekm",
+   "checked_at": "2026-12-10"
+  }
+ ],
+ "cinemas": [
+  {
+   "external_id": "cinema-paribu-forum-kayseri",
+   "name": "Paribu Cineverse — Forum Kayseri",
+   "place": "Hunat Mah., Sivas Cad., No:24/1, Kat:2, Forum Kayseri AVM, Melikgazi / Kayseri",
+   "checked_at": "2026-12-10",
+   "showtimes": [
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "13:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214406?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-10",
+     "time": "13:05",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214420?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Örümcek-Adam: Yepyeni Bir Gün",
+     "date": "2026-12-10",
+     "time": "13:05",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214415?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "13:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214431?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "14:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214312?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "14:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214316?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "15:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214411?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-10",
+     "time": "15:10",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214421?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Açlık Oyunları: Hasatta Gündoğumu",
+     "date": "2026-12-10",
+     "time": "15:20",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214427?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "15:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~213349?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "16:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214407?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-10",
+     "time": "16:20",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214416?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "16:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214432?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "17:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214313?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-10",
+     "time": "17:15",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214422?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "17:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214317?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "18:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214412?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "18:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~213350?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Açlık Oyunları: Hasatta Gündoğumu",
+     "date": "2026-12-10",
+     "time": "18:40",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214428?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Örümcek-Adam: Yepyeni Bir Gün",
+     "date": "2026-12-10",
+     "time": "18:45",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214417?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "19:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214408?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Tasallut: İloğlu Vakaları",
+     "date": "2026-12-10",
+     "time": "19:20",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214423?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "19:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214433?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "20:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214314?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "20:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214318?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "21:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214413?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "21:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~213351?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Hexe: Sihir Krallığı",
+     "date": "2026-12-10",
+     "time": "21:30",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214424?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "22:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214409?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-10",
+     "time": "22:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214418?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Açlık Oyunları: Hasatta Gündoğumu",
+     "date": "2026-12-10",
+     "time": "22:00",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214429?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "22:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214447?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Finnik: Görünmezlik Macerası",
+     "date": "2026-12-11",
+     "time": "10:30",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214551?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "11:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214503?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "11:15",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214647?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-11",
+     "time": "11:15",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214587?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "11:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214479?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-11",
+     "time": "11:45",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214623?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "12:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214527?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "12:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214435?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Finnik: Görünmezlik Macerası",
+     "date": "2026-12-11",
+     "time": "12:40",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214552?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "13:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214455?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-11",
+     "time": "13:20",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214588?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "14:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214504?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "14:15",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214648?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "14:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214480?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Finnik: Görünmezlik Macerası",
+     "date": "2026-12-11",
+     "time": "14:50",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214553?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "15:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214528?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-11",
+     "time": "15:25",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214589?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "15:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214436?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "16:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214456?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "17:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214505?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Finnik: Görünmezlik Macerası",
+     "date": "2026-12-11",
+     "time": "17:00",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214554?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "17:15",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214649?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "17:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214481?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-11",
+     "time": "17:30",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214590?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Açlık Oyunları: Hasatta Gündoğumu",
+     "date": "2026-12-11",
+     "time": "17:40",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214635?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "18:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214529?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "18:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214437?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "19:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214457?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-11",
+     "time": "19:10",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214575?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "19:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214611?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "20:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214506?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "20:15",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214650?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "20:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214482?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "21:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214530?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "21:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214438?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Örümcek-Adam: Yepyeni Bir Gün",
+     "date": "2026-12-11",
+     "time": "21:35",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214581?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "22:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214458?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "22:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214612?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Finnik: Görünmezlik Macerası",
+     "date": "2026-12-12",
+     "time": "10:30",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214555?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "11:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214507?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "11:15",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214651?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-12",
+     "time": "11:15",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214591?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "11:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214483?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-12",
+     "time": "11:45",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214624?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "12:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214531?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "12:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214443?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Finnik: Görünmezlik Macerası",
+     "date": "2026-12-12",
+     "time": "12:40",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214556?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "13:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214459?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-12",
+     "time": "13:20",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214592?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "14:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214508?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "14:15",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214652?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "14:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214484?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Finnik: Görünmezlik Macerası",
+     "date": "2026-12-12",
+     "time": "14:50",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214557?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "15:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214532?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-12",
+     "time": "15:25",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214593?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "15:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214444?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "16:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214460?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "17:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214509?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Finnik: Görünmezlik Macerası",
+     "date": "2026-12-12",
+     "time": "17:00",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214558?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "17:15",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214653?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "17:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214485?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-12",
+     "time": "17:30",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214594?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Açlık Oyunları: Hasatta Gündoğumu",
+     "date": "2026-12-12",
+     "time": "17:40",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214636?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "18:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214533?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "18:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214445?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "19:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214461?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-12",
+     "time": "19:10",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214576?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "19:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214613?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "20:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214510?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "20:15",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214654?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "20:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214486?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "21:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214534?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "21:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214446?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Örümcek-Adam: Yepyeni Bir Gün",
+     "date": "2026-12-12",
+     "time": "21:35",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214582?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "22:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214462?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "22:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214614?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Finnik: Görünmezlik Macerası",
+     "date": "2026-12-13",
+     "time": "10:30",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214559?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "11:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214511?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "11:15",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214655?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-13",
+     "time": "11:15",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214595?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "11:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214487?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-13",
+     "time": "11:45",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214625?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "12:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214535?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "12:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214439?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Finnik: Görünmezlik Macerası",
+     "date": "2026-12-13",
+     "time": "12:40",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214560?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "13:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214463?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-13",
+     "time": "13:20",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214596?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214512?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "14:15",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214656?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "14:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214488?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Finnik: Görünmezlik Macerası",
+     "date": "2026-12-13",
+     "time": "14:50",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214561?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "15:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214536?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-13",
+     "time": "15:25",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214597?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "15:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214440?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "16:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214464?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "17:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214513?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Finnik: Görünmezlik Macerası",
+     "date": "2026-12-13",
+     "time": "17:00",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214562?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "17:15",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214657?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "17:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214489?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-13",
+     "time": "17:30",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214598?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Açlık Oyunları: Hasatta Gündoğumu",
+     "date": "2026-12-13",
+     "time": "17:40",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214637?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "18:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214537?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "18:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214441?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "19:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214465?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-13",
+     "time": "19:10",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214577?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "19:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214615?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "20:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214514?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "20:15",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214658?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "20:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214490?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "21:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214538?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "21:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214442?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Örümcek-Adam: Yepyeni Bir Gün",
+     "date": "2026-12-13",
+     "time": "21:35",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214583?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "22:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214466?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "22:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000031~session~214616?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    }
+   ],
+   "ticket_url": "https://www.paribucineverse.com",
+   "latitude": 38.7392,
+   "longitude": 35.4865,
+   "coord_precision": "exact",
+   "auto": true
+  },
+  {
+   "external_id": "cinema-paribu-kayseri-park",
+   "name": "Paribu Cineverse — Kayseri Park",
+   "place": "Alparslan Mah., Orgeneral Eşref Bitlis Blv., No:10/145, Kayseri Park AVM, Melikgazi / Kayseri",
+   "checked_at": "2026-12-10",
+   "showtimes": [
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "13:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196868?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "13:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196878?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "14:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196873?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "İdeal Koca",
+     "date": "2026-12-10",
+     "time": "14:20",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196887?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "14:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196133?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-10",
+     "time": "14:30",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196893?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "15:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196117?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "15:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196883?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "16:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196869?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "16:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196879?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-10",
+     "time": "16:35",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196894?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-10",
+     "time": "16:45",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196888?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "17:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196874?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "17:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196134?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "18:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196118?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "18:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196884?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Açlık Oyunları: Hasatta Gündoğumu",
+     "date": "2026-12-10",
+     "time": "18:40",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196895?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "19:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196870?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Aşk Tesadüfleri Sever 3",
+     "date": "2026-12-10",
+     "time": "19:10",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196889?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "19:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196880?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "20:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196875?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "20:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196135?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "21:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196119?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "21:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196885?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-10",
+     "time": "21:55",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196890?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "22:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196871?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Açlık Oyunları: Hasatta Gündoğumu",
+     "date": "2026-12-10",
+     "time": "22:00",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196896?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "22:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196881?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "10:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196933?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-11",
+     "time": "10:40",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196972?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "11:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196909?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "11:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196960?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "12:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196897?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "12:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196990?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Aşk Tesadüfleri Sever 3",
+     "date": "2026-12-11",
+     "time": "12:45",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196921?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-11",
+     "time": "12:45",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196973?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "13:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196948?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "13:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196934?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "14:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196910?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "14:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196961?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-11",
+     "time": "14:50",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196974?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "15:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196898?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "15:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196991?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Açlık Oyunları: Hasatta Gündoğumu",
+     "date": "2026-12-11",
+     "time": "15:30",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196924?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "16:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196949?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "16:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196935?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-11",
+     "time": "16:55",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196975?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "17:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196911?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "17:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196962?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "18:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196899?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "18:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196992?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-11",
+     "time": "18:50",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196930?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "19:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196950?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "19:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196984?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "19:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196936?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "20:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196912?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "20:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196963?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "21:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196900?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Açlık Oyunları: Hasatta Gündoğumu",
+     "date": "2026-12-11",
+     "time": "21:15",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196925?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "21:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196993?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "22:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196951?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-11",
+     "time": "22:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196987?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-11",
+     "time": "22:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196937?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "10:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196938?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-12",
+     "time": "10:40",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196976?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "11:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196913?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "11:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196964?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "12:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196901?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "12:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196994?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Aşk Tesadüfleri Sever 3",
+     "date": "2026-12-12",
+     "time": "12:45",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196922?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-12",
+     "time": "12:45",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196977?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "13:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196952?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "13:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196939?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "14:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196914?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "14:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196965?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-12",
+     "time": "14:50",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196978?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "15:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196902?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "15:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196995?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Açlık Oyunları: Hasatta Gündoğumu",
+     "date": "2026-12-12",
+     "time": "15:30",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196926?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "16:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196953?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "16:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196940?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-12",
+     "time": "16:55",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196979?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "17:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196915?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "17:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196966?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "18:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196903?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "18:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196996?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-12",
+     "time": "18:50",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196931?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "19:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196954?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "19:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196985?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "19:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196941?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "20:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196916?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "20:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196967?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "21:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196904?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Açlık Oyunları: Hasatta Gündoğumu",
+     "date": "2026-12-12",
+     "time": "21:15",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196927?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "21:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196997?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "22:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196955?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-12",
+     "time": "22:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196988?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-12",
+     "time": "22:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196942?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "10:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196943?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-13",
+     "time": "10:40",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196980?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "11:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196917?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "11:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196968?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "12:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196905?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "12:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196998?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Aşk Tesadüfleri Sever 3",
+     "date": "2026-12-13",
+     "time": "12:45",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196923?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-13",
+     "time": "12:45",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196981?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "13:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196956?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "13:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196944?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196918?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "14:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196969?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-13",
+     "time": "14:50",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196982?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "15:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196906?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "15:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196999?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Açlık Oyunları: Hasatta Gündoğumu",
+     "date": "2026-12-13",
+     "time": "15:30",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196928?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "16:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196957?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "16:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196945?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+     "date": "2026-12-13",
+     "time": "16:55",
+     "format": "2D · Dublaj",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196983?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "17:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196919?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "17:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196970?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "18:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196907?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "18:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~197000?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-13",
+     "time": "18:50",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196932?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "19:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196958?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "19:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196986?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "19:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196946?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "20:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196920?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "20:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196971?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "21:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196908?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Açlık Oyunları: Hasatta Gündoğumu",
+     "date": "2026-12-13",
+     "time": "21:15",
+     "format": "2D · Altyazılı",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196929?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "21:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~197001?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "22:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196959?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-13",
+     "time": "22:00",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196989?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-13",
+     "time": "22:30",
+     "format": "2D",
+     "ticket_url": "https://www.paribucineverse.com/biletleme/~step~ticket~code~0000000041~session~196947?utm_source=sinema.siberofis.com&utm_medium=referral&utm_campaign=seans",
+     "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+    }
+   ],
+   "ticket_url": "https://www.paribucineverse.com",
+   "latitude": 38.7276,
+   "longitude": 35.5188,
+   "coord_precision": "exact",
+   "auto": true
+  },
+  {
+   "external_id": "cinema-onay-cinelux-ipeksaray",
+   "name": "Onay Cinelux — İpeksaray AVM",
+   "place": "Melikgazi Mah., Sivas Cad., İpeksaray AVM, Melikgazi / Kayseri",
+   "checked_at": "2026-12-10",
+   "showtimes": [],
+   "ticket_url": "https://biletinial.com",
+   "latitude": 38.7324,
+   "longitude": 35.5268,
+   "coord_precision": "approximate"
+  },
+  {
+   "external_id": "cinema-cinefora-ildem-park",
+   "name": "Cinefora — İldem Park AVM (Kaysermall)",
+   "place": "Gesi Fatih Mah., Günsazak Cad., İldem Park AVM, Melikgazi / Kayseri",
+   "checked_at": "2026-12-10",
+   "showtimes": [
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "11:00",
+     "hall": "Salon 4",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "Gupi ve Gülmeyen Kral",
+     "date": "2026-12-10",
+     "time": "11:00",
+     "hall": "Salon 2",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "Hexe: Sihir Krallığı",
+     "date": "2026-12-10",
+     "time": "11:00",
+     "hall": "Salon 6",
+     "format": "3D · Türkçe Dublaj · Öğrenci 160 TL",
+     "price": 170,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "11:30",
+     "hall": "Salon 5",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "12:00",
+     "hall": "Salon 3",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "Gupi ve Gülmeyen Kral",
+     "date": "2026-12-10",
+     "time": "13:00",
+     "hall": "Salon 2",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "Hexe: Sihir Krallığı",
+     "date": "2026-12-10",
+     "time": "13:30",
+     "hall": "Salon 6",
+     "format": "3D · Türkçe Dublaj · Öğrenci 160 TL",
+     "price": 170,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "14:00",
+     "hall": "Salon 4",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "14:30",
+     "hall": "Salon 5",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "15:00",
+     "hall": "Salon 3",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "Gupi ve Gülmeyen Kral",
+     "date": "2026-12-10",
+     "time": "15:00",
+     "hall": "Salon 2",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "Hexe: Sihir Krallığı",
+     "date": "2026-12-10",
+     "time": "16:00",
+     "hall": "Salon 6",
+     "format": "3D · Türkçe Dublaj · Öğrenci 160 TL",
+     "price": 170,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-10",
+     "time": "16:45",
+     "hall": "Salon 2",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "17:00",
+     "hall": "Salon 4",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "17:30",
+     "hall": "Salon 5",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "18:00",
+     "hall": "Salon 3",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "Açlık Oyunları: Hasatta Gündoğumu",
+     "date": "2026-12-10",
+     "time": "18:15",
+     "hall": "Salon 6",
+     "format": "2D · Türkçe Dublaj · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-10",
+     "time": "19:00",
+     "hall": "Salon 2",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "20:00",
+     "hall": "Salon 4",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "20:30",
+     "hall": "Salon 5",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "2 Aile Arasında",
+     "date": "2026-12-10",
+     "time": "21:00",
+     "hall": "Salon 3",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "Av. Mahsun: Ben Sana İnanıyorum",
+     "date": "2026-12-10",
+     "time": "21:15",
+     "hall": "Salon 2",
+     "format": "2D · Türkçe · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    },
+    {
+     "movie_title": "Açlık Oyunları: Hasatta Gündoğumu",
+     "date": "2026-12-10",
+     "time": "21:15",
+     "hall": "Salon 6",
+     "format": "2D · Türkçe Dublaj · Öğrenci 150 TL",
+     "price": 160,
+     "source_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora"
+    }
+   ],
+   "latitude": 38.786909,
+   "longitude": 35.605598,
+   "coord_precision": "approximate",
+   "ticket_url": "https://cinefora.com.tr/salonlarimiz/kayseri-ildem-park-cinefora",
+   "auto": true
+  },
+  {
+   "external_id": "cinema-kasseria-avm",
+   "name": "Kayseri Kasseria AVM Sineması",
+   "place": "Kasseria AVM, Melikgazi / Kayseri",
+   "checked_at": "2026-12-10",
+   "showtimes": []
+  },
+  {
+   "external_id": "cinema-develi-mustafa-aksu",
+   "name": "Develi Mustafa Aksu Kültür Merkezi Sineması",
+   "place": "Develi / Kayseri",
+   "checked_at": "2026-12-10",
+   "showtimes": []
+  }
+ ],
+ "movies": [
+  {
+   "title": "2 Aile Arasında",
+   "genres": "Komedi",
+   "duration_min": 137,
+   "age_rating": "10+",
+   "overview": "Fikret ve Solmaz, beklenmedik aile sırlarının eski gerilimleri gün yüzüne çıkarmasıyla kendilerini bir dizi komik yanlış anlamanın içinde bulurlar. İki aile çatışırken, kültürel farklılıklar ve kahkaha ön plana çıkar.",
+   "release_date": "2026-12-03",
+   "poster_url": "https://sinema.siberofis.com/poster/f3ba6cdfd8840fdc-400.webp",
+   "source_url": "https://sinema.siberofis.com/sehir/kayseri",
+   "original_title": "2 Aile Arasında"
+  },
+  {
+   "title": "Av. Mahsun: Ben Sana İnanıyorum",
+   "genres": "Komedi",
+   "duration_min": 104,
+   "age_rating": "16+",
+   "overview": "Zengin ve saygın müvekkiller edinme hayaliyle internete ilan veren hırslı avukat Mahsun'un planları, ev hapsine mahkûm edilen tehlikeli bir mafya figürünün kapısını çalmasıyla altüst olur. Bir anda organize suç dünyasının kaosuna çekilen Mahsun, başına kalan bu davetsiz beladan kurtulmaya çalışırken hem kariyerini hem de hayatını kurtarmak için trajikomik bir çıkmazın içine sürüklenir.",
+   "release_date": "2026-11-13",
+   "poster_url": "https://sinema.siberofis.com/poster/ae41915f371457df-400.webp",
+   "source_url": "https://sinema.siberofis.com/sehir/kayseri",
+   "original_title": "Av. Mahsun: Ben Sana İnanıyorum"
+  },
+  {
+   "title": "Açlık Oyunları: Hasatta Gündoğumu",
+   "original_title": "The Hunger Games:Sunrise on the Reaping",
+   "genres": "Aksiyon, Macera, Fantastik",
+   "duration_min": 150,
+   "age_rating": "13+",
+   "overview": "Açlık Oyunları olaylarından 24 yıl öncesine, 50. Açlık Oyunları ya da diğer adıyla İkinci Çeyrek Kıyamet'in kura çekimi için Panem dünyasına geri dönün.",
+   "release_date": "2026-11-18",
+   "poster_url": "https://sinema.siberofis.com/poster/b9504622ace5b0a9-400.webp",
+   "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+  },
+  {
+   "title": "Aşk Tesadüfleri Sever 3",
+   "genres": "Dram, Romantik",
+   "duration_min": 123,
+   "age_rating": "6+",
+   "overview": "1960’ların Ankara’sında bir çocuğun annesinden kalan kutuyu bir kız çocuğuna vermesiyle başlayan bağ, kutunun yıllar boyunca el değiştirmesiyle farklı hayatlara uzanır. Deniz’in ölümünün ardından kalbi sevdiği adam Özgür’e nakledilir. Kayıp ve suçlulukla içine kapanan Özgür, Mavi’nin organ bağışına dikkat çekmek için düzenlediği sosyal sorumluluk projesi sayesinde Mavi ile tanışır; ikili, geçmişlerindeki bağdan habersizdir.",
+   "release_date": "2026-11-20",
+   "poster_url": "https://sinema.siberofis.com/poster/100c8e5da61dec5f-400.webp",
+   "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+  },
+  {
+   "title": "Finnik: Görünmezlik Macerası",
+   "original_title": "Finnick 2",
+   "genres": "Macera, Animasyon, Aile, Komedi",
+   "duration_min": 88,
+   "age_rating": "6+",
+   "poster_url": "https://sinema.siberofis.com/poster/e2d4a98ecbebf210-400.webp",
+   "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+  },
+  {
+   "title": "Gupi ve Gülmeyen Kral",
+   "original_title": "Gupi ve Gülmeyen Kral",
+   "genres": "Animasyon, Macera, Komedi",
+   "duration_min": 81,
+   "source_url": "https://cinefora.com.tr/film/gupi-ve-gulmeyen-kral"
+  },
+  {
+   "title": "Hexe: Sihir Krallığı",
+   "original_title": "Hexed",
+   "genres": "Macera, Animasyon, Fantastik, Komedi",
+   "duration_min": 103,
+   "age_rating": "6+",
+   "overview": "Düşünmeden hareket eden ve kurallara uymayan Billie, gizli sihirli yeteneklerini keşfeder ve bu yetenekler onu Hexe adı verilen uçsuz bucaksız bir cadı diyarına doğru muhteşem bir yolculuğa çıkarır. Annesi Alice'le birlikte Billie, cadıların dünyasını sonsuza dek değiştirebilecek sırları ortaya çıkarır.",
+   "release_date": "2026-11-25",
+   "poster_url": "https://sinema.siberofis.com/poster/f18fa71cf2e24492-400.webp",
+   "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+  },
+  {
+   "title": "Nils ve Uçan Kaz: Bulutların Ötesinde",
+   "original_title": "Nils: The New Adventure",
+   "genres": "Animasyon",
+   "duration_min": 85,
+   "age_rating": "6+",
+   "poster_url": "https://sinema.siberofis.com/poster/756c98a9dbc070a5-400.webp",
+   "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+  },
+  {
+   "title": "Tasallut: İloğlu Vakaları",
+   "genres": "Korku",
+   "duration_min": 90,
+   "age_rating": "16+",
+   "poster_url": "https://sinema.siberofis.com/poster/18f9351da3a9b9b1-400.webp",
+   "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+  },
+  {
+   "title": "Örümcek-Adam: Yepyeni Bir Gün",
+   "original_title": "Spider-Man: Brand New Day",
+   "genres": "Aksiyon, Macera, Fantastik",
+   "duration_min": 150,
+   "age_rating": "13+",
+   "overview": "Artık onu hatırlamayan bir dünyada tam zamanlı olarak Örümcek Adamlık yapmak ve eski arkadaşlarının hayatlarına o olmadan devam ettiklerini görmenin yarattığı baskı, Peter Parker'da kontrol edemeyeceği bir değişimi tetikler. Ancak bu değişim; şehre ve sevdiklerine yönelik olan yeni bir tehdidi, yani kimsenin göremediği güçlü bir düşmanı durdurabilecek tek şey de olabilir.",
+   "release_date": "2026-07-29",
+   "poster_url": "https://sinema.siberofis.com/poster/cb6749fc63fd671a-400.webp",
+   "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+  },
+  {
+   "title": "İdeal Koca",
+   "original_title": "Wicker",
+   "genres": "Romantik, Fantastik, Komedi",
+   "duration_min": 105,
+   "age_rating": "16+",
+   "overview": "Deniz kıyısındaki bir köyün dış çeperinde, kötü kokan, bekâr ve sürekli alay konusu olan bir balıkçı kadın yaşar. Bir gün, dar görüşlü ve boğucu komşularından bıkınca, kendine hasır malzemeden bir koca yaptırır. Oldukça muhafazakâr olan bu kasabada, söz konusu sıra dışı aşk; öfkeye, kıskançlığa ve kaosa yol açar.",
+   "release_date": "2026-10-21",
+   "poster_url": "https://sinema.siberofis.com/poster/4af4649c4bd72eb4-400.webp",
+   "source_url": "https://sinema.siberofis.com/sehir/kayseri"
+  }
+ ],
+ "libraries": [
+  {
+   "external_id": "library-merkez-halk",
+   "name": "Merkez Halk Kütüphanesi",
+   "name_en": "Central Public Library",
+   "place": "Serçeönü Mahallesi Ahievran Cad. No:32 Kocasinan/Kayseri",
+   "source_url": "https://kutuphane.kayseri.bel.tr/Kutuphaneler/merkez-halk-kutuphanesi",
+   "hours": [
+    [
+     "08:00",
+     "23:00"
+    ],
+    [
+     "08:00",
+     "23:00"
+    ],
+    [
+     "08:00",
+     "23:00"
+    ],
+    [
+     "08:00",
+     "23:00"
+    ],
+    [
+     "08:00",
+     "23:00"
+    ],
+    [
+     "08:00",
+     "23:00"
+    ],
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "checked_at": "2026-12-10",
+   "latitude": 38.724972,
+   "longitude": 35.495849,
+   "coord_precision": "exact",
+   "open_data": true,
+   "phone": "0352 207 16 37",
+   "closed_on_holidays": true,
+   "membership": "Üyelik kütüphane danışmasında şahsen, T.C. kimlik kartıyla yapılır. İlk üyelik ve kart 3 TL, kart yenileme 20 TL. 15 gün süreyle 1 kitap ödünç verilir.",
+   "membership_en": "Register in person at the library desk with a Turkish ID card. First membership and card: 3 TL, card replacement: 20 TL. One book can be borrowed for 15 days.",
+   "study_area": true
+  },
+  {
+   "external_id": "library-sehir",
+   "name": "Şehir Kütüphanesi",
+   "name_en": "City Library",
+   "place": "Cumhuriyet Mahallesi İnönü Bulvarı No:79 Melikgazi/Kayseri",
+   "source_url": "https://kutuphane.kayseri.bel.tr/Kutuphaneler/sehir-kutuphanesi",
+   "hours": [
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ]
+   ],
+   "checked_at": "2026-12-10",
+   "latitude": 38.717431,
+   "longitude": 35.488822,
+   "coord_precision": "approximate",
+   "phone": "0352 666 38 33",
+   "closed_on_holidays": true,
+   "membership": "Üyelik kütüphane danışmasında şahsen, T.C. kimlik kartıyla yapılır. İlk üyelik ve kart 3 TL, kart yenileme 20 TL. 15 gün süreyle 1 kitap ödünç verilir.",
+   "membership_en": "Register in person at the library desk with a Turkish ID card. First membership and card: 3 TL, card replacement: 20 TL. One book can be borrowed for 15 days.",
+   "study_area": true
+  },
+  {
+   "external_id": "library-gevher-nesibe",
+   "name": "Gevher Nesibe Kütüphanesi",
+   "name_en": "Gevher Nesibe Library",
+   "place": "Gevher Nesibe Mahallesi Gür Sokak No: 12/1 Kocasinan/Kayseri",
+   "source_url": "https://kutuphane.kayseri.bel.tr/Kutuphaneler/gevher-nesibe-kutuphanesi",
+   "hours": [
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    null,
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "checked_at": "2026-12-10",
+   "latitude": 38.724303,
+   "longitude": 35.482161,
+   "coord_precision": "exact",
+   "open_data": true,
+   "phone": "0352 666 38 03",
+   "closed_on_holidays": true,
+   "membership": "Üyelik kütüphane danışmasında şahsen, T.C. kimlik kartıyla yapılır. İlk üyelik ve kart 3 TL, kart yenileme 20 TL. 15 gün süreyle 1 kitap ödünç verilir.",
+   "membership_en": "Register in person at the library desk with a Turkish ID card. First membership and card: 3 TL, card replacement: 20 TL. One book can be borrowed for 15 days.",
+   "study_area": true
+  },
+  {
+   "external_id": "library-sezai-karakoc",
+   "name": "Sezai Karakoç Kütüphanesi",
+   "name_en": "Sezai Karakoç Library",
+   "place": "Anafartalar Mahallesi Postane Sokak No: 14 Melikgazi/Kayseri",
+   "source_url": "https://kutuphane.kayseri.bel.tr/Kutuphaneler/sezai-karakoc-kutuphanesi",
+   "hours": [
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    null
+   ],
+   "checked_at": "2026-12-10",
+   "latitude": 38.742606,
+   "longitude": 35.391773,
+   "coord_precision": "exact",
+   "open_data": true,
+   "phone": "0352 326 72 22",
+   "closed_on_holidays": true,
+   "membership": "Üyelik kütüphane danışmasında şahsen, T.C. kimlik kartıyla yapılır. İlk üyelik ve kart 3 TL, kart yenileme 20 TL. 15 gün süreyle 1 kitap ödünç verilir.",
+   "membership_en": "Register in person at the library desk with a Turkish ID card. First membership and card: 3 TL, card replacement: 20 TL. One book can be borrowed for 15 days.",
+   "study_area": true
+  },
+  {
+   "external_id": "library-erkilet",
+   "name": "Erkilet Kütüphanesi",
+   "name_en": "Erkilet Library",
+   "place": "Osmangazi Mahallesi Erkilet Bulvarı No:560/A Kocasinan /Kayseri",
+   "source_url": "https://kutuphane.kayseri.bel.tr/Kutuphaneler/erkilet-kutuphanesi",
+   "hours": [
+    null,
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ]
+   ],
+   "checked_at": "2026-12-10",
+   "latitude": 38.787956,
+   "longitude": 35.454388,
+   "coord_precision": "exact",
+   "phone": "0352 666 38 43",
+   "closed_on_holidays": true,
+   "membership": "Üyelik kütüphane danışmasında şahsen, T.C. kimlik kartıyla yapılır. İlk üyelik ve kart 3 TL, kart yenileme 20 TL. 15 gün süreyle 1 kitap ödünç verilir.",
+   "membership_en": "Register in person at the library desk with a Turkish ID card. First membership and card: 3 TL, card replacement: 20 TL. One book can be borrowed for 15 days.",
+   "study_area": true
+  },
+  {
+   "external_id": "library-argincik",
+   "name": "Argıncık Semt Kütüphanesi",
+   "name_en": "Argıncık District Library",
+   "place": "Argıncık Mehmet Akif Ersoy Mahallesi Osmangazi Caddesi No:155 Kocasinan/Kayseri",
+   "source_url": "https://kutuphane.kayseri.bel.tr/Kutuphaneler/argincik-semt-kutuphanesi",
+   "hours": [
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    null,
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "checked_at": "2026-12-10",
+   "latitude": 38.747697,
+   "longitude": 35.515536,
+   "coord_precision": "exact",
+   "phone": "0352 666 38 35",
+   "closed_on_holidays": true,
+   "membership": "Üyelik kütüphane danışmasında şahsen, T.C. kimlik kartıyla yapılır. İlk üyelik ve kart 3 TL, kart yenileme 20 TL. 15 gün süreyle 1 kitap ödünç verilir.",
+   "membership_en": "Register in person at the library desk with a Turkish ID card. First membership and card: 3 TL, card replacement: 20 TL. One book can be borrowed for 15 days.",
+   "study_area": true
+  },
+  {
+   "external_id": "library-beyazsehir",
+   "name": "Beyazşehir Halk Kütüphanesi",
+   "name_en": "Beyazşehir Public Library",
+   "place": "Beyazşehir Mahallesi 4100. Sokak No:3 Kocasinan/Kayseri",
+   "source_url": "https://kutuphane.kayseri.bel.tr/Kutuphaneler/beyazsehir-halk-kutuphanesi",
+   "hours": [
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    null,
+    [
+     "09:00",
+     "21:00"
+    ]
+   ],
+   "checked_at": "2026-12-10",
+   "latitude": 38.78458,
+   "longitude": 35.587728,
+   "coord_precision": "exact",
+   "phone": "0352 666 38 34",
+   "closed_on_holidays": true,
+   "membership": "Üyelik kütüphane danışmasında şahsen, T.C. kimlik kartıyla yapılır. İlk üyelik ve kart 3 TL, kart yenileme 20 TL. 15 gün süreyle 1 kitap ödünç verilir.",
+   "membership_en": "Register in person at the library desk with a Turkish ID card. First membership and card: 3 TL, card replacement: 20 TL. One book can be borrowed for 15 days.",
+   "study_area": true
+  },
+  {
+   "external_id": "library-ziya-gokalp",
+   "name": "Ziya Gökalp Semt Kütüphanesi",
+   "name_en": "Ziya Gökalp District Library",
+   "place": "Ziya Gökalp Mahallesi Milli Egemenlik Caddesi No:5 Kocasinan/Kayseri",
+   "source_url": "https://kutuphane.kayseri.bel.tr/Kutuphaneler/ziya-gokalp-semt-kutuphanesi",
+   "hours": [
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    null,
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "checked_at": "2026-12-10",
+   "latitude": 38.743589,
+   "longitude": 35.442061,
+   "coord_precision": "exact",
+   "phone": "0352 666 38 36",
+   "closed_on_holidays": true,
+   "membership": "Üyelik kütüphane danışmasında şahsen, T.C. kimlik kartıyla yapılır. İlk üyelik ve kart 3 TL, kart yenileme 20 TL. 15 gün süreyle 1 kitap ödünç verilir.",
+   "membership_en": "Register in person at the library desk with a Turkish ID card. First membership and card: 3 TL, card replacement: 20 TL. One book can be borrowed for 15 days.",
+   "study_area": true
+  },
+  {
+   "external_id": "library-altinoluk",
+   "name": "Altınoluk Sosyal Yaşam Merkezi Kütüphanesi",
+   "name_en": "Altınoluk Community Centre Library",
+   "place": "Altınoluk Mahallesi Özgüven Sokak No:18 Melikgazi/Kayseri",
+   "source_url": "https://kutuphane.kayseri.bel.tr/Kutuphaneler/altinoluk-sosyal-yasam-merkezi",
+   "hours": [
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    null
+   ],
+   "checked_at": "2026-12-10",
+   "latitude": 38.69733,
+   "longitude": 35.437748,
+   "coord_precision": "approximate",
+   "phone": "0352 666 38 53",
+   "closed_on_holidays": true,
+   "membership": "Üyelik kütüphane danışmasında şahsen, T.C. kimlik kartıyla yapılır. İlk üyelik ve kart 3 TL, kart yenileme 20 TL. 15 gün süreyle 1 kitap ödünç verilir.",
+   "membership_en": "Register in person at the library desk with a Turkish ID card. First membership and card: 3 TL, card replacement: 20 TL. One book can be borrowed for 15 days.",
+   "study_area": true
+  },
+  {
+   "external_id": "library-fuat-attaroglu",
+   "name": "Fuat Attaroğlu Çocuk Kütüphanesi ve Müzik Okulu",
+   "name_en": "Fuat Attaroğlu Children's Library and Music School",
+   "place": "Mimarsinan, Bozantı Cd. No:105, 38020 Kocasinan/Kayseri",
+   "source_url": "https://kutuphane.kayseri.bel.tr/Kutuphaneler/fuat-attaroglu-cocuk-kutuphanesi",
+   "hours": [
+    null,
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "checked_at": "2026-12-10",
+   "latitude": 38.738681,
+   "longitude": 35.512207,
+   "coord_precision": "approximate",
+   "phone": "0352 666 38 48",
+   "closed_on_holidays": true,
+   "membership": "Üyelik kütüphane danışmasında şahsen, T.C. kimlik kartıyla yapılır. İlk üyelik ve kart 3 TL, kart yenileme 20 TL. 15 gün süreyle 1 kitap ödünç verilir.",
+   "membership_en": "Register in person at the library desk with a Turkish ID card. First membership and card: 3 TL, card replacement: 20 TL. One book can be borrowed for 15 days.",
+   "study_area": true
+  },
+  {
+   "external_id": "library-halit-ozkaya",
+   "name": "Halit Özkaya Kütüphanesi",
+   "name_en": "Halit Özkaya Library",
+   "place": "Aşağı Mah. Fuzuli Cad. No:2 Hacılar/Kayseri",
+   "source_url": "https://kutuphane.kayseri.bel.tr/Kutuphaneler/halit-ozkaya-kutuphanesi",
+   "hours": [
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    [
+     "09:00",
+     "21:00"
+    ],
+    null
+   ],
+   "checked_at": "2026-12-10",
+   "latitude": 38.647465,
+   "longitude": 35.451239,
+   "coord_precision": "approximate",
+   "phone": "0352 666 38 46",
+   "closed_on_holidays": true,
+   "membership": "Üyelik kütüphane danışmasında şahsen, T.C. kimlik kartıyla yapılır. İlk üyelik ve kart 3 TL, kart yenileme 20 TL. 15 gün süreyle 1 kitap ödünç verilir.",
+   "membership_en": "Register in person at the library desk with a Turkish ID card. First membership and card: 3 TL, card replacement: 20 TL. One book can be borrowed for 15 days.",
+   "study_area": true
+  },
+  {
+   "external_id": "library-ildem-yesilyurt",
+   "name": "İldem Yeşilyurt Kütüphanesi",
+   "name_en": "İldem Yeşilyurt Library",
+   "place": "Yeşilyurt Mahallesi. 3220. Cadde No: 14 İldem Yeşilyurt Sosyal Tesisi Melikgazi/Kayseri",
+   "source_url": "https://kutuphane.kayseri.bel.tr/Kutuphaneler/ildem-yesilyurt-kutuphanesi",
+   "hours": [
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    null
+   ],
+   "checked_at": "2026-12-10",
+   "latitude": 38.80518,
+   "longitude": 35.614462,
+   "coord_precision": "approximate",
+   "phone": "0352 666 38 45",
+   "closed_on_holidays": true,
+   "membership": "Üyelik kütüphane danışmasında şahsen, T.C. kimlik kartıyla yapılır. İlk üyelik ve kart 3 TL, kart yenileme 20 TL. 15 gün süreyle 1 kitap ödünç verilir.",
+   "membership_en": "Register in person at the library desk with a Turkish ID card. First membership and card: 3 TL, card replacement: 20 TL. One book can be borrowed for 15 days.",
+   "study_area": true
+  },
+  {
+   "external_id": "library-mevlana",
+   "name": "Mevlana Kütüphanesi",
+   "name_en": "Mevlana Library",
+   "place": "Mevlana Mahallesi Elçibey Caddesi No:37B Talas/Kayseri",
+   "source_url": "https://kutuphane.kayseri.bel.tr/Kutuphaneler/mevlana-kutuphanesi",
+   "hours": [
+    null,
+    [
+     "09:00",
+     "23:00"
+    ],
+    [
+     "09:00",
+     "23:00"
+    ],
+    [
+     "09:00",
+     "23:00"
+    ],
+    [
+     "09:00",
+     "23:00"
+    ],
+    [
+     "09:00",
+     "23:00"
+    ],
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "checked_at": "2026-12-10",
+   "latitude": 38.704633,
+   "longitude": 35.553557,
+   "coord_precision": "approximate",
+   "phone": "0352 666 38 31",
+   "closed_on_holidays": true,
+   "membership": "Üyelik kütüphane danışmasında şahsen, T.C. kimlik kartıyla yapılır. İlk üyelik ve kart 3 TL, kart yenileme 20 TL. 15 gün süreyle 1 kitap ödünç verilir.",
+   "membership_en": "Register in person at the library desk with a Turkish ID card. First membership and card: 3 TL, card replacement: 20 TL. One book can be borrowed for 15 days.",
+   "study_area": true
+  },
+  {
+   "external_id": "library-talas-mevlana-sym",
+   "name": "Talas Mevlana Sosyal Yaşam Merkezi Kütüphanesi",
+   "name_en": "Talas Mevlana Community Centre Library",
+   "place": "Mevlana Mahallesi Orgeneral Hulusi Akar Bulvarı No:250 Talas/Kayseri",
+   "source_url": "https://kutuphane.kayseri.bel.tr/Kutuphaneler/talas-mevlana-sosyal-yasam-merkezi-kutuphanesi",
+   "hours": [
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    null
+   ],
+   "checked_at": "2026-12-10",
+   "latitude": 38.71916,
+   "longitude": 35.557878,
+   "coord_precision": "approximate",
+   "phone": "0352 666 38 51",
+   "closed_on_holidays": true,
+   "membership": "Üyelik kütüphane danışmasında şahsen, T.C. kimlik kartıyla yapılır. İlk üyelik ve kart 3 TL, kart yenileme 20 TL. 15 gün süreyle 1 kitap ödünç verilir.",
+   "membership_en": "Register in person at the library desk with a Turkish ID card. First membership and card: 3 TL, card replacement: 20 TL. One book can be borrowed for 15 days.",
+   "study_area": true
+  },
+  {
+   "external_id": "library-yakut",
+   "name": "Yakut Semt Kütüphanesi",
+   "name_en": "Yakut District Library",
+   "place": "Yakut Mahallesi Elisevenler Caddesi No 6/D Kocasinan/Kayseri",
+   "source_url": "https://kutuphane.kayseri.bel.tr/Kutuphaneler/yakut-semt-kutuphanesi",
+   "hours": [
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    [
+     "09:00",
+     "18:00"
+    ],
+    null
+   ],
+   "checked_at": "2026-12-10",
+   "latitude": 38.738165,
+   "longitude": 35.493043,
+   "coord_precision": "approximate",
+   "phone": "0352 666 38 49",
+   "closed_on_holidays": true,
+   "membership": "Üyelik kütüphane danışmasında şahsen, T.C. kimlik kartıyla yapılır. İlk üyelik ve kart 3 TL, kart yenileme 20 TL. 15 gün süreyle 1 kitap ödünç verilir.",
+   "membership_en": "Register in person at the library desk with a Turkish ID card. First membership and card: 3 TL, card replacement: 20 TL. One book can be borrowed for 15 days.",
+   "study_area": true
+  },
+  {
+   "external_id": "library-hisarcik",
+   "name": "Hisarcık Halk Kütüphanesi",
+   "name_en": "Hisarcık Public Library",
+   "place": "Kayseri (adres bilgisi mevcut değil)",
+   "source_url": "https://acikveri.kayseri.bel.tr/veri-seti/kayseri-kutuphaneler/31",
+   "hours": null,
+   "checked_at": "2026-12-10",
+   "latitude": 38.63365,
+   "longitude": 35.516958,
+   "coord_precision": "exact",
+   "open_data": true
+  },
+  {
+   "external_id": "library-selcuklu",
+   "name": "Mimarsinan Selçuklu Halk Kütüphanesi",
+   "name_en": "Mimarsinan Selçuklu Public Library",
+   "place": "Kayseri (adres bilgisi mevcut değil)",
+   "source_url": "https://acikveri.kayseri.bel.tr/veri-seti/kayseri-kutuphaneler/31",
+   "hours": null,
+   "checked_at": "2026-12-10",
+   "latitude": 38.732114,
+   "longitude": 35.595824,
+   "coord_precision": "exact",
+   "open_data": true
+  },
+  {
+   "external_id": "library-feyzioglu",
+   "name": "A. Necmettin Feyzioğlu Halk Kütüphanesi",
+   "name_en": "A. Necmettin Feyzioğlu Public Library",
+   "place": "Kayseri (adres bilgisi mevcut değil)",
+   "source_url": "https://acikveri.kayseri.bel.tr/veri-seti/kayseri-kutuphaneler/31",
+   "hours": null,
+   "checked_at": "2026-12-10",
+   "latitude": 38.723895,
+   "longitude": 35.493771,
+   "coord_precision": "exact",
+   "open_data": true
+  },
+  {
+   "external_id": "library-hikmet-tas",
+   "name": "Merkez Hikmet Taş Çocuk Kütüphanesi",
+   "name_en": "Hikmet Taş Children's Library",
+   "place": "Kayseri (adres bilgisi mevcut değil)",
+   "source_url": "https://acikveri.kayseri.bel.tr/veri-seti/kayseri-kutuphaneler/31",
+   "hours": null,
+   "checked_at": "2026-12-10",
+   "latitude": 38.734295,
+   "longitude": 35.479223,
+   "coord_precision": "exact",
+   "open_data": true
+  },
+  {
+   "external_id": "library-erkiletli-mehmet-pasa",
+   "name": "Erkiletli Mehmet Paşa Halk Kütüphanesi",
+   "name_en": "Erkiletli Mehmet Pasha Public Library",
+   "place": "Kayseri (adres bilgisi mevcut değil)",
+   "source_url": "https://acikveri.kayseri.bel.tr/veri-seti/kayseri-kutuphaneler/31",
+   "hours": null,
+   "checked_at": "2026-12-10",
+   "latitude": 38.806203,
+   "longitude": 35.450623,
+   "coord_precision": "exact",
+   "open_data": true
+  },
+  {
+   "external_id": "library-incesu",
+   "name": "İncesu İlçe Halk Kütüphanesi",
+   "name_en": "İncesu Public Library",
+   "place": "Kayseri (adres bilgisi mevcut değil)",
+   "source_url": "https://acikveri.kayseri.bel.tr/veri-seti/kayseri-kutuphaneler/31",
+   "hours": null,
+   "checked_at": "2026-12-10",
+   "latitude": 38.624594,
+   "longitude": 35.186677,
+   "coord_precision": "exact",
+   "open_data": true
+  },
+  {
+   "external_id": "library-rasit-efendi",
+   "name": "Raşit Efendi Eski Eserler Kütüphanesi",
+   "name_en": "Raşit Efendi Rare Books Library",
+   "place": "Kayseri (adres bilgisi mevcut değil)",
+   "source_url": "https://acikveri.kayseri.bel.tr/veri-seti/kayseri-kutuphaneler/31",
+   "hours": null,
+   "checked_at": "2026-12-10",
+   "latitude": 38.719773,
+   "longitude": 35.485979,
+   "coord_precision": "exact",
+   "open_data": true
+  },
+  {
+   "external_id": "library-talas-timucin",
+   "name": "Talas Fatma-Kemal Timuçin İlçe Halk Kütüphanesi",
+   "name_en": "Talas Fatma-Kemal Timuçin Public Library",
+   "place": "Kayseri (adres bilgisi mevcut değil)",
+   "source_url": "https://acikveri.kayseri.bel.tr/veri-seti/kayseri-kutuphaneler/31",
+   "hours": null,
+   "checked_at": "2026-12-10",
+   "latitude": 38.682271,
+   "longitude": 35.561357,
+   "coord_precision": "exact",
+   "open_data": true
+  },
+  {
+   "external_id": "library-75-yil",
+   "name": "75. Yıl İl Halk Kütüphanesi",
+   "name_en": "75th Anniversary Provincial Library",
+   "place": "Kayseri (adres bilgisi mevcut değil)",
+   "source_url": "https://acikveri.kayseri.bel.tr/veri-seti/kayseri-kutuphaneler/31",
+   "hours": null,
+   "checked_at": "2026-12-10",
+   "latitude": 38.716475,
+   "longitude": 35.498569,
+   "coord_precision": "exact",
+   "open_data": true
+  },
+  {
+   "external_id": "library-yesil-mahalle",
+   "name": "Yeşil Mahalle Kütüphanesi",
+   "name_en": "Yeşil Mahalle Library",
+   "place": "Kayseri (adres bilgisi mevcut değil)",
+   "source_url": "https://acikveri.kayseri.bel.tr/veri-seti/kayseri-kutuphaneler/31",
+   "hours": null,
+   "checked_at": "2026-12-10",
+   "latitude": 38.760353,
+   "longitude": 35.467663,
+   "coord_precision": "exact",
+   "open_data": true
+  },
+  {
+   "external_id": "library-yesilhisar",
+   "name": "Yeşilhisar Halk Kütüphanesi",
+   "name_en": "Yeşilhisar Public Library",
+   "place": "Kayseri (adres bilgisi mevcut değil)",
+   "source_url": "https://acikveri.kayseri.bel.tr/veri-seti/kayseri-kutuphaneler/31",
+   "hours": null,
+   "checked_at": "2026-12-10",
+   "latitude": 38.35186,
+   "longitude": 35.089724,
+   "coord_precision": "exact",
+   "open_data": true
+  },
+  {
+   "external_id": "library-nny",
+   "name": "Nuh Naci Yazgan Üniversitesi Kütüphanesi",
+   "name_en": "Nuh Naci Yazgan University Library",
+   "place": "Kayseri (adres bilgisi mevcut değil)",
+   "source_url": "https://acikveri.kayseri.bel.tr/veri-seti/kayseri-kutuphaneler/31",
+   "hours": null,
+   "checked_at": "2026-12-10",
+   "latitude": 38.785092,
+   "longitude": 35.405641,
+   "coord_precision": "exact",
+   "open_data": true
+  }
+ ]
+}

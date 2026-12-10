@@ -1,0 +1,13 @@
+# Bu depo herkese açıktır. Site dosyaları ve gizli bilgiler buraya konmaz.
+db.php
+*.php
+*.sql
+*.env
+.env*
+*.key
+*.pem
+*.zip
+*.bak
+__pycache__/
+*.pyc
+*.tmp
